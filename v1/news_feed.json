@@ -1,5 +1,49 @@
 [
   {
+    "id": "a56fdeb5461b",
+    "title": "Here's How Much London Heathrow Charges Airlines To Land A Boeing 777",
+    "summary": "How much does Heathrow really charge for a Boeing 777? Passenger numbers may matter more than the aircraft itself.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-11-30T06:00:17Z",
+    "url": "https://simpleflying.com/heres-how-much-london-heathrow-charges-airlines-to-land-a-boeing-777/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "6650e3757dbf",
+    "title": "The Airbus A321neo Seats Up To 244 Passengers With Cabin Flex, But Will Airlines Ever Fly That Many?",
+    "summary": "Cabin Flex allows for 244 seats to be added, but why does no airline currently meet that maximum?",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-11-30T01:00:18Z",
+    "url": "https://simpleflying.com/airbus-a321neo-seats-244-passengers-cabin-flex-airlines-ever-fly-many/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "34415f8d3a33",
+    "title": "Why Pilots Sometimes Land Hard On Purpose",
+    "summary": "A harder landing often feels dramatic, but it is frequently the safer landing.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-11-30T00:30:18Z",
+    "url": "https://simpleflying.com/why-pilots-sometimes-land-hard-on-purpose/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "8797bb60f0ea",
+    "title": "Why Airliners Stop At About 560 MPH Instead Of Cruising Faster",
+    "summary": "There seems to be a cruising speed limit that exists in commercial aviation, so what is causing that?",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-11-30T00:00:18Z",
+    "url": "https://simpleflying.com/why-airliners-stop-cruise/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "1271ef2b9b6b",
     "title": "Delta Air Lines Scrambles For Pilot Substitutes After 3 Declare Themselves Too Fatigued To Fly",
     "summary": "Reserve pilot crews were tapped in Atlanta and Minneapolis to alleviate schedule constraints caused by three pilots calling out fatigued.",
@@ -1392,7 +1436,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-11-24T23:31:00Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/november/24/training-and-safety-tip-calculate-anticipate-aviate?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/november/24/training-and-safety-tip-calculate-anticipate-aviate?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1722,7 +1766,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-11-24T01:45:31Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/november/23/faa-lifts-centennial-airport-operations-restrictions?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/november/23/faa-lifts-centennial-airport-operations-restrictions?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -2153,50 +2197,6 @@
     "publishedDate": "2026-11-22T05:00:18Z",
     "url": "https://simpleflying.com/united-airlines-american-airlines/chicago-o-hare/",
     "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "c889ac57744b",
-    "title": "Why Airlines Accept The Airbus A321XLR's Heavier 101.5-Tonne Maximum Takeoff Weight On Flights Shorter Than An Hour",
-    "summary": "Airlines have ultimately deemed the weight penalty a necessary trade-off for the Airbus A321XLR.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-22T02:00:17Z",
-    "url": "https://simpleflying.com/airlines-accept-airbus-a321xlr-heavier-101-tonne-maximum-takeoff-weight-flights-shorter-hour/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "9f919ccd7afc",
-    "title": "The True Cost Airbus Charges For An A330neo Compared With Boeing's 787-9 Dreamliner",
-    "summary": "The cost of widebody airliners depends on the specific airline environment in which they operate, where even small marginal differences can matter.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-22T01:00:17Z",
-    "url": "https://simpleflying.com/true-cost-airbus-charges-a330neo-compared-boeing-787-9-dreamliner/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "f7098e5ced67",
-    "title": "Why Delta Air Lines Quietly Added ETOPS Certification To Its Boeing 737-900ERs Even Though They Don't Fly Transatlantic & Pacific Legs",
-    "summary": "How the carrier manages its ETOPS narrowbody fleet.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-21T23:00:17Z",
-    "url": "https://simpleflying.com/why-delta-air-lines-quietly-added-etops-boeing-737-900ers-dont-fly-transatlantic-pacific-legs/",
-    "airlineTag": "Delta Air Lines",
-    "isBreaking": false
-  },
-  {
-    "id": "827bb7dbdb54",
-    "title": "Delta Air Lines Flight Halts Taxi In Boston After Cat Escapes Kennel, Runs Loose In Cabin",
-    "summary": "\"Have a good day, meow\": an unusual situation gives controllers a laugh.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-21T21:40:38Z",
-    "url": "https://simpleflying.com/delta-air-lines-flight-halts-taxi-boston-cat-escapes-kennel-runs-loose-cabin/",
-    "airlineTag": "Delta Air Lines",
     "isBreaking": false
   }
 ]
