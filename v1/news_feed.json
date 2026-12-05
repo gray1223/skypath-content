@@ -1,5 +1,104 @@
 [
   {
+    "id": "32ae3318711a",
+    "title": "US DOT Set To Ban Airlines From Making Parents Pay To Sit With Their Young Kids",
+    "summary": "Any parent knows traveling with kids is chaotic; strategic packing and preassigned seats bring calmer boarding moments.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-05T05:33:54Z",
+    "url": "https://simpleflying.com/us-dot-ban-airlines-charging-parents-sit-with-young-kids/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "56e973646c00",
+    "title": "The Island Airport Famously Giving Widebody Pilots Zero Room For Floating",
+    "summary": "Flying on the razor's edge every day to safely deliver vacationers to the sunny shores of Maho Beach.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-05T02:00:18Z",
+    "url": "https://simpleflying.com/island-airport-famously-giving-widebody-pilots-zero-room-floating/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "a68d6ba3d4b4",
+    "title": "Does A Lease Termination Notice Mean Norse Atlantic's 12 Boeing 787-9s Have Been Repossessed?",
+    "summary": "Norse Atlantic has filed for bankruptcy, but what is going on with its fleet?",
+    "source": "Simple Flying",
+    "category": "military",
+    "publishedDate": "2026-12-05T01:00:18Z",
+    "url": "https://simpleflying.com/lease-termination-notice-norse-atlantic-12-boeing-787-9s-repossessed/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "f6d4f8a5686d",
+    "title": "After Pentagon Warnings, Leaked \u201cProject Arrow\u201d Blueprint Maps An F-35A Future Without The Gripen",
+    "summary": "The latest twist in a spiraling fighter procurement program at the Royal Canadian Air Force.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-05T00:00:18Z",
+    "url": "https://simpleflying.com/project-arrow-blueprint-maps-f-35a-future-without-gripen/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "3e72b1966cf1",
+    "title": "American Airlines Adds Flights To Operate Largest-Ever Spring Break Schedule In 2027",
+    "summary": "American Airlines is targeting record spring break demand with additional flights as international destinations grow increasingly important.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-04T22:31:59Z",
+    "url": "https://simpleflying.com/american-airlines-adds-flights-operate-largest-ever-spring-break-schedule-2027/",
+    "airlineTag": "American Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "fc3c67206e5a",
+    "title": "Pilot Numbers Follow The Clock, Cabin Crew Follow The Aircraft: How Qantas Staffs Its Ultra-Long-Haul Flights",
+    "summary": "Various factors influence the number of pilots and cabin crew Qantas assigns to its long- and ultra-long-haul flights.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-04T21:00:19Z",
+    "url": "https://simpleflying.com/pilot-numbers-follow-clock-cabin-crew-follow-aircraft-qantas-staffs-ulr-flights/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "c0a90be9a830",
+    "title": "Here's What Pilots Notice First When Switching Between The Airbus A350 & Boeing 787 Cockpits",
+    "summary": "Comparing the flight decks of two of the world's most advanced widebody airliners.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-04T20:57:59Z",
+    "url": "https://simpleflying.com/what-pilots-notice-when-switching-between-airbus-a350-boeing-787-cockpits/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "09c390320f06",
+    "title": "8,000 Miles: Delta Air Lines' 11 New Ultra-Long Nonstop Routes",
+    "summary": "A350-900s stretch Delta's nonstop reach from Atlanta to Johannesburg and Seattle to Singapore in marathon flights.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-04T20:35:18Z",
+    "url": "https://simpleflying.com/8000-miles-deltas-11-new-ultra-long-nonstop-routes/",
+    "airlineTag": "Delta Air Lines",
+    "isBreaking": false
+  },
+  {
+    "id": "fa52f11f5109",
+    "title": "India\u2019s SpiceJet to suspend all scheduled flights for six days",
+    "summary": "SpiceJet, once India\u2019s second-largest domestic airline, plans to suspend all scheduled flights for six days starting December 5,&#8230; The post India\u2019s SpiceJet to suspend all scheduled flights for six days appeared first on AeroTime.",
+    "source": "AeroTime",
+    "category": "industry",
+    "publishedDate": "2026-12-04T20:14:14Z",
+    "url": "https://www.aerotime.aero/articles/spicejet-suspend-scheduled-flights-december",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "1d30b95b8569",
     "title": "Navy Struggles To Retain TOPGUN Instructors",
     "summary": "Navy leaders warn that pilot departures are leaving critical aviation leadership positions unfilled as the service considers bonuses and career changes to retain experienced aviators.",
@@ -2098,105 +2197,6 @@
     "publishedDate": "2026-11-27T09:21:24Z",
     "url": "https://www.aerotime.aero/articles/leonardo-m346-frecce-tricolori-rollout",
     "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "2b33da8b318d",
-    "title": "Boeing\u2019s Dave Schulte on why Southeast Asia will need 5,000 new jets by 2045",
-    "summary": "Boeing said it expects Southeast Asia to need almost 5,000 new commercial airplanes over the next two decades.&#8230; The post Boeing\u2019s Dave Schulte on why Southeast Asia will need 5,000 new jets by 2045 appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-11-27T04:00:00Z",
-    "url": "https://www.aerotime.aero/articles/boeings-dave-schulte-on-why-southeast-asia-will-need-5000-new-jets-by-2045",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "891ea2b594d6",
-    "title": "How Many Lockheed C-5 Galaxies Are Left In 2026?",
-    "summary": "The US Air Force has 52 C-5Ms left, and it now plans to fly them until 2050 even as fewer than four in ten are mission capable.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-27T00:30:17Z",
-    "url": "https://simpleflying.com/how-many-lockheed-c-5-galaxies-left/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "603ec2cd82ef",
-    "title": "Why A Part 103 Ultralight Needs No Pilot's License In The US & Weighs Under 254 Pounds",
-    "summary": "A look at single-seat ultralights that trade range and speed for regulatory freedom and strict operating limits.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-27T00:00:18Z",
-    "url": "https://simpleflying.com/part-103-ultralight-no-pilots-license-254-pounds/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "c53aff82bd20",
-    "title": "United Airlines Pilot Suspended On TSA Orders Over Support For Terror Group, Report Says",
-    "summary": "United's reported pilot suspension comes amid growing concerns over insider threats to aviation and renewed scrutiny of airline security.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-26T23:56:48Z",
-    "url": "https://simpleflying.com/united-airlines-pilot-suspended-tsa-orders-terror-group/",
-    "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "def366b33226",
-    "title": "How JetBlue's Bag Fee Hike Makes A BlueFirst Base Fare From $249, Bag Included, Look Like A Real Alternative",
-    "summary": "Why JetBlue's new first class is actually quite compelling on price, and why this could be a problem.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-26T23:00:18Z",
-    "url": "https://simpleflying.com/jetblue-bag-fee-hike-bluefirst-base-fare-249-bag-included-real-alternative/",
-    "airlineTag": "JetBlue Airways",
-    "isBreaking": false
-  },
-  {
-    "id": "bee2e8815ce0",
-    "title": "The 5 Biggest Airbus A220 Fleets In 2026 Don't Even Include The Jet's Launch Operator",
-    "summary": "The leading carriers entrusting their regional network to the smallest of Airbus' jets.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-26T22:01:18Z",
-    "url": "https://simpleflying.com/5-biggest-airbus-a220-fleets-2026-dont-include-jets-launch-operator/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "15dc4d683416",
-    "title": "Here's What Pilots First Notice When Switching From The Boeing 737 MAX To The Airbus A320neo",
-    "summary": "Stepping into the cockpit of an Airbus A320neo after flying the Boeing 737 MAX reveals a world of differences.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-26T21:48:24Z",
-    "url": "https://simpleflying.com/here-is-what-pilots-first-notice-when-switching-from-the-boeing-737-max-to-the-airbus-a320neo/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "e2fd15a1de3e",
-    "title": "Why American Airlines\u2019 Late Bet On The Airbus A319 Is Still Paying Off",
-    "summary": "The aircraft plays a unique role in the carrier's extensive fleet.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-26T21:00:18Z",
-    "url": "https://simpleflying.com/why-american-airlines-late-bet-airbus-a319-still-paying-off/",
-    "airlineTag": "American Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "8af28fab80e6",
-    "title": "Only 22% Full: Breeze Airways' 11 Emptiest Routes Revealed",
-    "summary": "Some coast to coast transcontinental routes pack modern A220s near capacity while niche regional links lag far behind.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-26T20:22:11Z",
-    "url": "https://simpleflying.com/22pc-full-breeze-airways-11-emptiest-routes/",
-    "airlineTag": "Breeze Airways",
     "isBreaking": false
   }
 ]
