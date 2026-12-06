@@ -1,5 +1,82 @@
 [
   {
+    "id": "e88cf04c2e7c",
+    "title": "Spirit Airlines' Abandoned $250 Million Campus Gets Second Life As Atlas Air's Headquarters",
+    "summary": "The cargo giant will turn the former Spirit HQ near FLL into its main corporate base.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-06T15:25:45Z",
+    "url": "https://simpleflying.com/atlas-air-headquarters-former-spirit-airlines-campus/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "bfc2f186bade",
+    "title": "Why Airline Pilots Deliberately Shut Down An Airbus A320 Engine While Taxiing",
+    "summary": "Have you ever noticed an A320 taxiing with just one engine? It is not because of a failure, rather something that helps airline economics",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-06T14:30:18Z",
+    "url": "https://simpleflying.com/why-airline-pilots-deliberately-shut-down-an-airbus-a320-engine-while-taxiing/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "d450e3813f7f",
+    "title": "Why Alaska Airlines Is Betting On The Boeing 787-10 For Its Next 5 Long-Haul Jets",
+    "summary": "Alaska is looking to go global, and the 787-10 is seen as the perfect option to make that a reality.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-06T14:00:18Z",
+    "url": "https://simpleflying.com/why-alaska-airlines-boeing-787-10-next-5-long-haul-jets/",
+    "airlineTag": "Alaska Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "5a2bbbf112d2",
+    "title": "Boeing Lands Very First 777X Order From A US Operator",
+    "summary": "Boeing has announced its first order for the 777X to come from a US operator. But it\u2019s perhaps not what you\u2019d immediately expect as it\u2019s NOT a passenger carrier.The US planemaker, on December 1st, revealed that FedEx had ordered a total of 16 aircraft, including eight Boeing 7...",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-06T13:31:18Z",
+    "url": "https://simpleflying.com/video/boeing-lands-very-first-777x-order-from-a-us-operator/",
+    "airlineTag": "FedEx Express",
+    "isBreaking": false
+  },
+  {
+    "id": "39a014ca066b",
+    "title": "How Many Crew Members Does It Take To Fly Air Force One?",
+    "summary": "The VC-25A needs four people on its flight deck and up to 30 crew in total. A two-pilot 747-8 replacement could change that.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-06T13:00:18Z",
+    "url": "https://simpleflying.com/how-many-crew-members-does-it-take-to-fly-air-force-one/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "15307d0d92c7",
+    "title": "Eliance\u2019s bankruptcy grounds emergency services helicopters across Spain",
+    "summary": "Spanish helicopter operator Eliance Helicopter Global Services lost its operating licence on December 4, 2026, after entering insolvency&#8230; The post Eliance\u2019s bankruptcy grounds emergency services helicopters across Spain appeared first on AeroTime.",
+    "source": "AeroTime",
+    "category": "military",
+    "publishedDate": "2026-12-06T10:22:23Z",
+    "url": "https://www.aerotime.aero/articles/eliances-bankruptcy-grounds-emergency-services-helicopter-fleets-across-spain",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "48b52710561b",
+    "title": "Here\u2019s Where United Airlines Flies Its Rare Boeing 767-400ERs In 2026",
+    "summary": "The 767-400ER is easily one of the most rare aircraft variants in the world. Here is where United is flying the type.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-06T08:00:18Z",
+    "url": "https://simpleflying.com/where-united-airlines-flies-rare-boeing-767-400ers-2026/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
     "id": "d26ac850ad2a",
     "title": "It's Getting Harder To Tell The Difference Between Business Class & First: Did Airlines Ever Want It This Way?",
     "summary": "Why first class is no longer as popular today as in the past, and where it still shines.",
@@ -2120,83 +2197,6 @@
     "publishedDate": "2026-11-27T21:00:19Z",
     "url": "https://simpleflying.com/cargolux-approval-fly-boeing-747-freighters-airport-most-flyers-never-heard-of/",
     "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "ba96910ed7bb",
-    "title": "Boeing wins $2.82 billion order for 15 more KC-46 tankers",
-    "summary": "The US Air Force has awarded Boeing a $2.82 billion contract for 15 KC-46A Pegasus aerial refueling tankers,&#8230; The post Boeing wins $2.82 billion order for 15 more KC-46 tankers appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-11-27T20:57:00Z",
-    "url": "https://www.aerotime.aero/articles/boeing-kc-46-tanker-order-lot-13",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "23dd2c675b20",
-    "title": "JetBlue Launches 16 New Nonstop Routes: See Full List Now",
-    "summary": "They're all from one major airport...",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-27T20:01:18Z",
-    "url": "https://simpleflying.com/jetblue-launches-16-new-nonstop-routes/",
-    "airlineTag": "JetBlue Airways",
-    "isBreaking": false
-  },
-  {
-    "id": "0513140b3cd2",
-    "title": "Is Lufthansa Really Hiring 1,000 Pilots By 2033 While Cutting 1,000 Hub Jobs?",
-    "summary": "Lufthansa has proposed both cuts and new recruitment, but the situation is not so straightforward.",
-    "source": "Simple Flying",
-    "category": "hiring",
-    "publishedDate": "2026-11-27T20:01:18Z",
-    "url": "https://simpleflying.com/lufthansa-really-hiring-1000-pilots-2033-cutting-1000-hub-jobs/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "3a254d0f45ba",
-    "title": "Aerom\u00e9xico to revamp B787 fleet with new Premier One suites, Premium Economy",
-    "summary": "Aerom\u00e9xico will revamp the cabins of its entire Boeing 787 fleet, the airline announced on November 23, 2026.&#8230; The post Aerom\u00e9xico to revamp B787 fleet with new Premier One suites, Premium Economy appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-11-27T19:43:35Z",
-    "url": "https://www.aerotime.aero/articles/aeromexico-to-revamp-b787-fleet-with-new-premier-one-suites-premium-economy",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "cef1d36245c8",
-    "title": "Hackers breach US Air Force cloud platform used for air defense",
-    "summary": "Hackers broke into a US Air Force cloud platform that hosts a system for monitoring North American airspace,&#8230; The post Hackers breach US Air Force cloud platform used for air defense appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-11-27T19:28:25Z",
-    "url": "https://www.aerotime.aero/articles/us-air-force-cloud-one-cyberattack",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "69c85bef81a9",
-    "title": "Woman Killed By Spinning Propeller at Alaska Airport",
-    "summary": "State police are now investigating.",
-    "source": "Flying Magazine",
-    "category": "industry",
-    "publishedDate": "2026-11-27T16:54:30Z",
-    "url": "https://www.flyingmag.com/woman-killed-by-spinning-propeller-at-alaska-airport/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "7168aadd71b1",
-    "title": "FedEx Jet Overruns Miami Runway, No Injuries Reported",
-    "summary": "Boeing MD-11 freighter overran Runway 26R/8L.",
-    "source": "Flying Magazine",
-    "category": "industry",
-    "publishedDate": "2026-11-27T16:44:14Z",
-    "url": "https://www.flyingmag.com/fedex-cargo-jet-miami-airport-runway-excursion/",
-    "airlineTag": "FedEx Express",
     "isBreaking": false
   }
 ]
