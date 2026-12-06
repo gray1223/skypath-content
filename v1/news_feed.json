@@ -1,5 +1,104 @@
 [
   {
+    "id": "f7a4e76498c8",
+    "title": "Delta Air Lines\u2019 Limited-Time Salt Lake City-Peru Flights Cuts Travel Time From 20 To 9 Hours",
+    "summary": "Delta has resumed its seasonal Salt Lake City\u2013Lima flights, cutting travel time to Peru from 20 to nine hours with a Boeing 767-300ER.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-06T23:20:35Z",
+    "url": "https://simpleflying.com/delta-air-lines-limited-time-salt-lake-city-peru-flights-cuts-travel-time-20-9-hours/",
+    "airlineTag": "Delta Air Lines",
+    "isBreaking": false
+  },
+  {
+    "id": "fa752428cf01",
+    "title": "Search For Malaysia Airlines Flight MH370 Resumes Nearly 13 Years After It Vanished",
+    "summary": "Ocean Infinity is set to resume the operation in the Indian Ocean.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-06T23:07:00Z",
+    "url": "https://simpleflying.com/malaysia-airlines-mh370-search-resumes-nearly-13-years-later/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "60aa7bd6edf5",
+    "title": "5 Airbus A220 Operators With Cold-Weather Hubs, But Only 2 Fall Under The FAA's Proposed Freezing-Fog Takeoff Rule",
+    "summary": "The FAA's A220 freezing-fog takeoff ban hits Delta, JetBlue, and Breeze, while Air Canada and airBaltic face Canada's version of the rule.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-06T22:00:18Z",
+    "url": "https://simpleflying.com/5-airbus-a220-operators-cold-weather-hubs-2-fall-under-faa-proposed-freezing-fog-takeoff-rule/",
+    "airlineTag": "Delta Air Lines",
+    "isBreaking": false
+  },
+  {
+    "id": "c80b7200224c",
+    "title": "The Failure We Chose to Ignore: How Cognitive Bias Hijacks Good Pilots",
+    "summary": "Why sound judgment matters as much as flying proficiency.",
+    "source": "AvWeb",
+    "category": "training",
+    "publishedDate": "2026-12-06T20:59:23Z",
+    "url": "https://avweb.com/features/the-failure-we-chose-to-ignore/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "f9ba2f10360b",
+    "title": "Southwest Airlines Flight Delayed 3 Hours After Forward-Door Maintenance Issue At DCA",
+    "summary": "A Southwest Boeing 737 was delayed at Washington Reagan after a jet bridge became caught in its door, disrupting its next flight to Nashville.",
+    "source": "Simple Flying",
+    "category": "military",
+    "publishedDate": "2026-12-06T20:56:32Z",
+    "url": "https://simpleflying.com/southwest-airlines-flight-delayed-3-hours-jet-bridge-caught-door-arrival-dca/",
+    "airlineTag": "Southwest Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "70a7c3be3f98",
+    "title": "Pan Am Flew For 64 Years Before Collapsing Overnight In December 1991",
+    "summary": "Pan Am evokes an extraordinary amount of nostalgia, although its decline was drawn out and cannibalistic resulting in an emaciated airline at the end.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-06T20:00:18Z",
+    "url": "https://simpleflying.com/pan-am-flew-64-years-before-collapsing-overnight-december-1991/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "5eee2b77fedd",
+    "title": "How Many Pilots Qantas Needs To Fly Its 17-Hour Boeing 787-9 Flights From Perth To London",
+    "summary": "The route is one of the world's longest nonstop commercial services.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-06T18:00:20Z",
+    "url": "https://simpleflying.com/how-many-pilots-qantas-needs-fly-17-hour-boeing-787-9-flights-perth-london/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "fdf8693c6f8f",
+    "title": "Wizz Air Cancels 21 UK Routes: See Full List Now",
+    "summary": "The cancelations are spread across five bases.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-06T17:00:18Z",
+    "url": "https://simpleflying.com/wizz-air-cuts-21-uk-routes/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "551c9ce529ff",
+    "title": "Concorde Flew Supersonic For 27 Years & Only 20 Were Ever Built",
+    "summary": "Concorde flew passengers at Mach 2 from 1976 to 2003, but only 20 were built. Here's why it stayed rare, and why the FAA may reopen supersonic flight.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-06T17:00:18Z",
+    "url": "https://simpleflying.com/concorde-flew-supersonic-27-years-only-20-ever-built/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "e88cf04c2e7c",
     "title": "Spirit Airlines' Abandoned $250 Million Campus Gets Second Life As Atlas Air's Headquarters",
     "summary": "The cargo giant will turn the former Spirit HQ near FLL into its main corporate base.",
@@ -633,7 +732,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-03T23:26:41Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/03/congress-probes-atc-modernization?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/03/congress-probes-atc-modernization?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1249,7 +1348,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-01T19:33:00Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/01/training-and-safety-tip-winter-wardrobe?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/01/training-and-safety-tip-winter-wardrobe?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -2097,105 +2196,6 @@
     "category": "industry",
     "publishedDate": "2026-11-28T13:00:18Z",
     "url": "https://simpleflying.com/gta-vi-real-world-planes-aircraft-based-on/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "ca8765b36226",
-    "title": "How Much Does An Ultralight Aircraft Cost In The US?",
-    "summary": "Ultralight kits start just under $11,000, and ready-to-fly models reach the mid-$30,000s, with no registration or pilot certificate required.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-28T12:00:19Z",
-    "url": "https://simpleflying.com/how-much-does-an-ultralight-aircraft-cost-in-the-us/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "95ffb1b7ad56",
-    "title": "Why An Airbus A321XLR Captain Crossing The Atlantic Thinks About Diversions Differently Than A Boeing 787 Captain",
-    "summary": "A 787 can fly 330 minutes from the nearest diversion airport. An A321XLR gets 180. Here is what that difference means over the North Atlantic.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-28T11:15:18Z",
-    "url": "https://simpleflying.com/airbus-a321xlr-captain-crossing-atlantic-thinks-diversions-differently-boeing-787-captain/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "27b5d9fb7f2f",
-    "title": "Delta Air Lines\u2019 Oldest Airbuses Have Tail Numbers From An Airline That Doesn\u2019t Exist",
-    "summary": "Examining the unique backstory behind Delta's longest-serving single-aisle twinjets from Europe's top planemaker.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-28T09:00:18Z",
-    "url": "https://simpleflying.com/why-delta-air-lines-oldest-airbuses-tail-numbers-airline-doesnt-exist/",
-    "airlineTag": "Delta Air Lines",
-    "isBreaking": false
-  },
-  {
-    "id": "4f73474dfbb3",
-    "title": "How Many Crew Members Does It Take To Fly A B-1 Lancer?",
-    "summary": "It takes a full team to operate the US Air Force's fastest bomber.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-28T06:00:17Z",
-    "url": "https://simpleflying.com/how-many-crew-members-take-b-1-lancer/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "6e3e0160718c",
-    "title": "The Airbus A380 Burns Over 3,000 Gallons An Hour & Still Pays Off For Emirates",
-    "summary": "Even with a staggering fuel burn, the A380 still lives on at Emirates.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-28T00:01:18Z",
-    "url": "https://simpleflying.com/airbus-a380-burns-3000-gallons-hour-pays-off-emirates/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "577a7beb6dc4",
-    "title": "Lawmakers Criticize FAA Deploying New \u201cUntested\u201d AI Tool Days Before Nationwide Grounding",
-    "summary": "Lawmakers have questioned the FAA's accelerated nationwide AI rollout amid mounting concerns over air traffic control safety and modernization.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-27T23:45:18Z",
-    "url": "https://simpleflying.com/lawmakers-criticize-faa-deploying-new-untested-ai-tool-days-before-nationwide-grounding/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "3e7026b2f2b8",
-    "title": "How Much Does A Boeing 737 MAX Pilot Make At Southwest Airlines In 2026?",
-    "summary": "Boeing 737 MAX pilot pay at Southwest looks simple on paper, but seniority, TFP and extra compensation reveal a very different story.",
-    "source": "Simple Flying",
-    "category": "pay",
-    "publishedDate": "2026-11-27T22:00:18Z",
-    "url": "https://simpleflying.com/southwest-airlines-boeing-737-max-pilot-pay-2026/",
-    "airlineTag": "Southwest Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "1573a5060da0",
-    "title": "EASA orders emergency checks of Airbus H160 cockpit windows",
-    "summary": "Europe\u2019s aviation safety regulator has ordered emergency inspections of Airbus H160-B helicopters after an assembly-line check revealed that&#8230; The post EASA orders emergency checks of Airbus H160 cockpit windows appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-11-27T21:13:00Z",
-    "url": "https://www.aerotime.aero/articles/airbus-h160-emergency-cockpit-window-inspections",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "6f44a9d19c55",
-    "title": "Why Cargolux Won Approval To Fly Boeing 747 Freighters To An Airport Most Flyers Have Never Heard Of",
-    "summary": "Cargolux is betting that this airport is the best kept secret in Central Asia",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-27T21:00:19Z",
-    "url": "https://simpleflying.com/cargolux-approval-fly-boeing-747-freighters-airport-most-flyers-never-heard-of/",
     "airlineTag": null,
     "isBreaking": false
   }
