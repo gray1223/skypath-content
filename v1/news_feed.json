@@ -1,5 +1,82 @@
 [
   {
+    "id": "d26ac850ad2a",
+    "title": "It's Getting Harder To Tell The Difference Between Business Class & First: Did Airlines Ever Want It This Way?",
+    "summary": "Why first class is no longer as popular today as in the past, and where it still shines.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-06T05:00:18Z",
+    "url": "https://simpleflying.com/getting-harder-tell-difference-business-class-first-airlines-ever-want-it-this-way/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "80c2a2b06bdd",
+    "title": "Mid-Flight Throttle Jam Triggers FAA's Second Airbus A220 Safety Order In A Week",
+    "summary": "Crew struggle with a jammed thrust lever reveals a hidden assembly fault and prompts rapid safety actions industrywide.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-06T04:09:59Z",
+    "url": "https://simpleflying.com/mid-flight-throttle-jam-faa-second-airbus-a220-safety-order/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "c85551bd3ce8",
+    "title": "These Are The Oldest Boeing 737s Southwest Airlines Flies In 2026",
+    "summary": "Southwest is still relying on 737s that are over 20 years old for daily rotations across the US.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-06T02:00:17Z",
+    "url": "https://simpleflying.com/oldest-boeing-737s-southwest-airlines-flies-2026/",
+    "airlineTag": "Southwest Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "6a09396b488c",
+    "title": "The 5 Heaviest Cargo Aircraft Ranked By Maximum Payload Now That The An-225 Is Gone",
+    "summary": "The five super heavyweight freighters vying for Mriya's vacant crown as the world's largest airlifter.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-06T01:00:18Z",
+    "url": "https://simpleflying.com/5-heaviest-cargo-aircraft-ranked-maximum-payload-an-225-gone/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "136105cfbb2b",
+    "title": "Edelweiss To Operate Flights On SWISS-Branded Airbus A220s From Zurich Next Summer",
+    "summary": "Edelweiss is turning to its sister airline's smaller Airbus A220s to supplement its short-haul fleet during next summer's peak.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-05T23:05:18Z",
+    "url": "https://simpleflying.com/edelweiss-operte-flights-swiss-branded-airbus-a220s-zurich-next-summer/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "ab0e90b7642a",
+    "title": "We Tracked The World's Longest Commercial Flights: Here's How Long They Really Took",
+    "summary": "The world's longest flights by distance aren't necessarily the longest in the air. Our Flight Tracker data reveals a surprising ranking.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-05T21:00:18Z",
+    "url": "https://simpleflying.com/we-tracked-worlds-longest-commercial-flights/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "52801bc7e556",
+    "title": "Man Arrested After Breaching Security & Running Across Runway At Phoenix Sky Harbor",
+    "summary": "Thunderstorms and a runway intruder stalled operations at PHX, delaying dozens of services at the American Airlines hub.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-05T20:11:39Z",
+    "url": "https://simpleflying.com/man-arrested-breaching-security-running-across-runway-phoenix-sky-harbor/",
+    "airlineTag": "American Airlines",
+    "isBreaking": false
+  },
+  {
     "id": "815534431120",
     "title": "How Much Does It Cost To Fly Delta One?",
     "summary": "Breaking down the cost and benefits of Delta's revamped business class.",
@@ -2120,83 +2197,6 @@
     "publishedDate": "2026-11-27T16:44:14Z",
     "url": "https://www.flyingmag.com/fedex-cargo-jet-miami-airport-runway-excursion/",
     "airlineTag": "FedEx Express",
-    "isBreaking": false
-  },
-  {
-    "id": "45ae967673cb",
-    "title": "\u2018Aviation Start\u2019 Episode 8 Maps the Path From Enlisted Mechanic to Vice President of Maintenance",
-    "summary": "Recorded live at NBAA-BACE, ACI Jet's Adam Barron explains how he earned his A&#038;P in the Air Force, why the maintenance shortage is already here, and the one thing he can't teach a new hire.",
-    "source": "Flying Magazine",
-    "category": "hiring",
-    "publishedDate": "2026-11-27T16:25:09Z",
-    "url": "https://www.flyingmag.com/aviation-start-episode-8-maps-the-path-from-enlisted-mechanic-to-vice-president-of-maintenance/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "2f0b6aad802b",
-    "title": "United Airlines\u2019 Oldest Aircraft Is Over 30 Years Old & It\u2019s Still Going Strong In 2026",
-    "summary": "The 767-300ER is still an incredibly valuable asset for United and its global operations.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-27T16:00:18Z",
-    "url": "https://simpleflying.com/united-airlines-oldest-aircraft-30-years-old-still-going-strong-2026/",
-    "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "222731ef7cdf",
-    "title": "Woman Killed by Spinning Propeller at Alaska Airport",
-    "summary": "State troopers say the aircraft had stopped on a taxiway when the woman approached it.",
-    "source": "AvWeb",
-    "category": "industry",
-    "publishedDate": "2026-11-27T15:55:00Z",
-    "url": "https://avweb.com/aviation-news/woman-killed-spinning-propeller-alaska/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "3a180b33003e",
-    "title": "Duffy to Testify Before Senate on Nationwide Ground Stop",
-    "summary": "Lawmakers will examine the FAA\u2019s response to the November outage and its request for additional modernization funding.",
-    "source": "AvWeb",
-    "category": "industry",
-    "publishedDate": "2026-11-27T15:13:23Z",
-    "url": "https://avweb.com/aviation-news/duffy-to-testify-before-senate-ground-stop/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "c1e54c61371a",
-    "title": "Why Most Airliners Can\u2019t Reverse Out Of The Gate On Their Own",
-    "summary": "Why can't airliners reverse out of the gate? Discover why powerbacks disappeared, which aircraft used them, and how the C-17 still reverses.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-27T15:00:18Z",
-    "url": "https://simpleflying.com/why-airliners-do-not-reverse-gate-own/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "e98f84bce50e",
-    "title": "FedEx MD-11 Overruns Runway in Miami",
-    "summary": "The Thanksgiving Eve incident marks the second cargo aircraft runway overrun at Miami International Airport in less than three months.",
-    "source": "AvWeb",
-    "category": "industry",
-    "publishedDate": "2026-11-27T14:55:58Z",
-    "url": "https://avweb.com/aviation-news/fedex-md-11-overruns-runway-in-miami/",
-    "airlineTag": "FedEx Express",
-    "isBreaking": false
-  },
-  {
-    "id": "aeb8706b8b84",
-    "title": "Days After A Nationwide Ground Stop, 6 In 10 Americans Say Fares Are Air Travel's Biggest Problem",
-    "summary": "Air fares remain Americans largest concern, with air traffic control and cybersecurity close behind.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-27T13:59:29Z",
-    "url": "https://simpleflying.com/yougov-poll-americans-air-travel-fares-air-traffic-control/",
-    "airlineTag": null,
     "isBreaking": false
   }
 ]
