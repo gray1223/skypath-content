@@ -1,5 +1,27 @@
 [
   {
+    "id": "dd42e7ab167a",
+    "title": "Why American Airlines Returned To Airbus After 14 Years Of Boeing Loyalty",
+    "summary": "American is now the largest operator of the A320 family worldwide.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-07T06:00:18Z",
+    "url": "https://simpleflying.com/american-airlines-broke-14-years-loyalty-worlds-largest-airbus-operator/",
+    "airlineTag": "American Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "449a31d7c399",
+    "title": "Which Airline Flies The Longest Embraer E175 Route In The US In 2026?",
+    "summary": "The furthest puddle jumps in the portfolio of Embraer's popular regional jet.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-07T00:01:18Z",
+    "url": "https://simpleflying.com/airline-flies-longest-embraer-e175-route-us-2026/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "f7a4e76498c8",
     "title": "Delta Air Lines\u2019 Limited-Time Salt Lake City-Peru Flights Cuts Travel Time From 20 To 9 Hours",
     "summary": "Delta has resumed its seasonal Salt Lake City\u2013Lima flights, cutting travel time to Peru from 20 to nine hours with a Boeing 767-300ER.",
@@ -732,7 +754,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-03T23:26:41Z",
-    "url": "https://aopa.org/news-and-media/all-news/2026/december/03/congress-probes-atc-modernization?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/03/congress-probes-atc-modernization?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1348,7 +1370,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-01T19:33:00Z",
-    "url": "https://aopa.org/news-and-media/all-news/2026/december/01/training-and-safety-tip-winter-wardrobe?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/01/training-and-safety-tip-winter-wardrobe?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -2174,28 +2196,6 @@
     "category": "industry",
     "publishedDate": "2026-11-28T14:00:00Z",
     "url": "https://www.flyingmag.com/faa-proposed-ad-734-us-bombardier-business-jets/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "bfb7d990fdbe",
-    "title": "Delta\u2019s Amazon Wi-Fi At Risk Of Delay As Boeing-Lockheed Rocket Failure Destroys 40 Satellites",
-    "summary": "Delta Air Lines' high-speed WiFi rollout plans have hit another potential hurdle following the in-flight failure of a United Launch Alliance (ULA) rocket in mid-November. The Vulcan rocket experienced what ULA is calling an 'anomaly' shortly after its launch on November 15th, ...",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-28T13:24:18Z",
-    "url": "https://simpleflying.com/video/delta-s-amazon-wi-fi-at-risk-of-delay-as-boeing-lockheed-rocket-failure-destroys-40-satellites/",
-    "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "e71dfed5aa46",
-    "title": "The Real-World Planes GTA VI's Aircraft Are Based On",
-    "summary": "The planes in the new GTA game have fictional names, but they are clearly based on real world aircraft.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-11-28T13:00:18Z",
-    "url": "https://simpleflying.com/gta-vi-real-world-planes-aircraft-based-on/",
     "airlineTag": null,
     "isBreaking": false
   }
