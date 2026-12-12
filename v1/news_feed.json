@@ -1,5 +1,82 @@
 [
   {
+    "id": "0f5642946328",
+    "title": "Real Life \u2018Home Alone\u2019: Family Realized They Boarded A United Airlines Flight Without Son",
+    "summary": "A gate agent and pilot coordinated to bring the missing passenger aboard, and the flight left nine minutes late.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-12T19:26:37Z",
+    "url": "https://simpleflying.com/family-realizes-boarded-united-airlines-flight-without-son/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "f832ac523321",
+    "title": "How Long Does An Airbus A350 Maintenance Program Update Take?",
+    "summary": "A new EASA directive tightens Airbus A350 maintenance limits. The FAA's 90-hour estimate raises a bigger question for airlines.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-12T19:00:18Z",
+    "url": "https://simpleflying.com/how-long-airbus-a350-maintenance-program-update/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "9d5a93a4ae72",
+    "title": "The End Of An Era: Fort Myers Loses Sole Transatlantic Flight After 33 Years",
+    "summary": "The airline cites network reviews as its A330s shift toward more lucrative routes across its wider schedule.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-12T18:53:41Z",
+    "url": "https://simpleflying.com/the-end-of-an-era-fort-myers-loses-sole-transatlantic-flight-after-33-years/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "7eb24e0cf38a",
+    "title": "American Airlines Accused Of AI-Prompted Passenger Email, But Says It Was \u201cHuman Error\u201d",
+    "summary": "Ayman's 15,000-mile award followed rules requiring refunds when paid airline services are not provided.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-12T18:26:05Z",
+    "url": "https://simpleflying.com/american-airlines-accused-ai-prompted-passenger-email-human-error/",
+    "airlineTag": "American Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "c73b197c7426",
+    "title": "Why The US Air Force Is Quietly Buying Up Lufthansa's Boeing 747s In 2026",
+    "summary": "The purchase reflects the growing strain on the Air Force One replacement program.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-12T17:34:52Z",
+    "url": "https://simpleflying.com/why-the-us-air-force-buying-up-lufthansas-boeing-747s-in-2026/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "89e8825cce4b",
+    "title": "How Exactly Does Frontier Airlines Keep Fares Low Even Though It Flies Some Of The Newest Airbus Jets?",
+    "summary": "Frontier Airlines operates some of the newest jets available while keeping its fares low.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-12T17:00:17Z",
+    "url": "https://simpleflying.com/how-frontier-airlines-keep-fares-low-even-though-flies-newest-airbus-jets/",
+    "airlineTag": "Frontier Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "9035c4ff2f4b",
+    "title": "Delta Air Lines Flies 163 Boeing 737-900ERs, More Than Any Other Aircraft Type In Its Mainline Fleet",
+    "summary": "Why a stretched single-aisle is the backbone of the world's third-largest fleet.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-12T16:00:17Z",
+    "url": "https://simpleflying.com/delta-air-lines-boeing-737-900er-largest-fleet-type/",
+    "airlineTag": "Delta Air Lines",
+    "isBreaking": false
+  },
+  {
     "id": "d3addba79b0b",
     "title": "Why American Airlines Actually Couldn\u2019t Revert Back To A Bare Metal On Its Latest Retro Livery",
     "summary": "The technical difficulties that stripped away AA's classic metallic color scheme.",
@@ -2120,83 +2197,6 @@
     "publishedDate": "2026-12-03T20:30:18Z",
     "url": "https://simpleflying.com/delta-air-lines-launches-4-new-long-haul-routes-from-major-hub/",
     "airlineTag": "Delta Air Lines",
-    "isBreaking": false
-  },
-  {
-    "id": "722709fc66c6",
-    "title": "The Real Reason Why Orlando Still Hasn't Become A Hub For A Major US Airline",
-    "summary": "Unpacking how affordable air carriers divided and conquered the 'big three' at MCO.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-03T20:00:20Z",
-    "url": "https://simpleflying.com/real-reason-orlando-still-hasnt-become-hub-major-us-airline/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "460ac1d77086",
-    "title": "What\u2019s a GA Airport Worth?",
-    "summary": "As pilots contend with rising fees, rent increases and even hangar evictions and airport closures, economic data offers a look at what communities stand to lose.",
-    "source": "AvWeb",
-    "category": "industry",
-    "publishedDate": "2026-12-03T19:04:05Z",
-    "url": "https://avweb.com/insider/whats-a-ga-airport-worth/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "72af2c250041",
-    "title": "Oshkosh ATC Provider Plans AI Integration",
-    "summary": "Staff at FAA-contracted towers could be among first to use AI for \u2018playback and transcription\u2019 of pilot-controller communications.",
-    "source": "Flying Magazine",
-    "category": "industry",
-    "publishedDate": "2026-12-03T18:30:00Z",
-    "url": "https://www.flyingmag.com/oshkosh-airport-atc-provider-ai-integration/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "2036923fca6f",
-    "title": "Two Killed in Texas Beechcraft Baron Accident",
-    "summary": "The aircraft was conducting a training flight when it crashed into a home southeast of Dallas.",
-    "source": "AvWeb",
-    "category": "regulatory",
-    "publishedDate": "2026-12-03T17:37:06Z",
-    "url": "https://avweb.com/flight-safety/accidents-ntsb/two-killed-texas-beechcraft-baron-accident/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "db6aced0c42b",
-    "title": "Mesa Sets Vote on Revised Falcon Field Landing Fees",
-    "summary": "Flight schools continue to oppose a weight-based fee structure that would charge roughly $10 per landing for typical training aircraft.",
-    "source": "AvWeb",
-    "category": "training",
-    "publishedDate": "2026-12-03T16:45:42Z",
-    "url": "https://avweb.com/aviation-news/mesa-vote-revised-falcon-field-landing-fee/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "7f5cf0dcf073",
-    "title": "Riyadh Air showcases cabin interiors for A321neo fleet",
-    "summary": "Riyadh Air has revealed details of the two types of cabins it will offer onboard its new Airbus&#8230; The post Riyadh Air showcases cabin interiors for A321neo fleet appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-03T16:43:10Z",
-    "url": "https://www.aerotime.aero/articles/riyadh-air-showcases-cabin-interiors-for-a321neo-fleet",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "8e7420c8db64",
-    "title": "Cracked Cessna 425 Engine Mounts Prompt FAA Investigation",
-    "summary": "Federal regulators are seeking inspection data following reports of cracks in three engine mounts on two aircraft.",
-    "source": "AvWeb",
-    "category": "industry",
-    "publishedDate": "2026-12-03T16:36:36Z",
-    "url": "https://avweb.com/aviation-news/cessna-425-engine-mounts-faa-investigation/",
-    "airlineTag": null,
     "isBreaking": false
   }
 ]
