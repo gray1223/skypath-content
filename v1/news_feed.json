@@ -1,5 +1,71 @@
 [
   {
+    "id": "cea9055b0d1d",
+    "title": "Airbus Vs. Boeing: Who Had The Bigger Order Book In 2026?",
+    "summary": "Tallying up how each of the world's aerospace juggernauts fared this year.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-17T12:01:18Z",
+    "url": "https://simpleflying.com/airbus-vsboeing-who-won-2026/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "f610280365ff",
+    "title": "Korean Air completes Asiana integration, marks launch with Bound for More livery",
+    "summary": "Korean Air has completed its integration with Asiana Airlines and began operating as a single airline on December&#8230; The post Korean Air completes Asiana integration, marks launch with Bound for More livery appeared first on AeroTime.",
+    "source": "AeroTime",
+    "category": "industry",
+    "publishedDate": "2026-12-17T11:37:39Z",
+    "url": "https://www.aerotime.aero/articles/korean-air-completes-asiana-integration-marks-launch-with-bound-for-more-livery",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "bd808e2a4aaa",
+    "title": "Norwegian to launch 11 new routes connecting Nordics and Europe for summer 2027",
+    "summary": "Norwegian Air Shuttle has announced the launch of 11 new routes for the summer season of 2027, with&#8230; The post Norwegian to launch 11 new routes connecting Nordics and Europe for summer 2027 appeared first on AeroTime.",
+    "source": "AeroTime",
+    "category": "industry",
+    "publishedDate": "2026-12-17T09:09:53Z",
+    "url": "https://www.aerotime.aero/articles/norwegian-to-launch-11-new-routes-connecting-nordics-and-europe-for-summer-2027",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "b9ebba23717f",
+    "title": "France explains why US spy plane was turned away from its airspace",
+    "summary": "A US Air Force RC-135W Rivet Joint that turned back off the coast of Brittany on December 12,&#8230; The post France explains why US spy plane was turned away from its airspace appeared first on AeroTime.",
+    "source": "AeroTime",
+    "category": "industry",
+    "publishedDate": "2026-12-17T09:01:24Z",
+    "url": "https://www.aerotime.aero/articles/france-us-rc135-spy-plane-overflight-clearance",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "46fa187b27a9",
+    "title": "The Big Apple's Largest Airport's Nearly $20 Billion Price Tag To Rebuild Almost Every Terminal",
+    "summary": "A drastic overhaul will ultimately see two new and two refurbished terminals operating at JFK.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-17T09:00:17Z",
+    "url": "https://simpleflying.com/big-apple-largest-airport-nearly-20-billion-price-tag-rebuild-almost-every-terminal/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "ca072c60efb2",
+    "title": "Southwest 737 Pilots Glimpse 'Rather Large' Mystery Object In Landing Lights Near Chicago",
+    "summary": "The crew had only seconds to react after spotting an unidentified object ahead of their aircraft.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-17T07:47:46Z",
+    "url": "https://simpleflying.com/southwest-airlines-boeing-737-pilots-mystery-object-landing-lights-chicago/",
+    "airlineTag": "Southwest Airlines",
+    "isBreaking": false
+  },
+  {
     "id": "e1ec8bc1f15f",
     "title": "6 Airlines With The World's Most Superior Business Class Dining In 2026",
     "summary": "These airlines all offer restaurant-level dining at 30,000 feet.",
@@ -50,7 +116,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-16T21:47:24Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/16/cyber-concern-arrives-at-the-ga-panel?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/16/cyber-concern-arrives-at-the-ga-panel?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -435,7 +501,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-15T23:59:00Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/15/training-and-safety-tip-the-perfect-landing?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/15/training-and-safety-tip-the-perfect-landing?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1381,7 +1447,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-10T23:29:00Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/10/pr-aopa-applauds-house-passage-of-aviation-mental-health-medication-bills?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/10/pr-aopa-applauds-house-passage-of-aviation-mental-health-medication-bills?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1634,7 +1700,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-09T23:03:07Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/09/orchestrating-art-and-aviation?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/09/orchestrating-art-and-aviation?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1656,7 +1722,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-09T22:27:00Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/09/the-best-lessons-are-shared?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/09/the-best-lessons-are-shared?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1832,7 +1898,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-09T01:19:00Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/08/training-and-safety-tip-screenslaver?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/08/training-and-safety-tip-screenslaver?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1843,7 +1909,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-09T00:42:25Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/08/safety-bill-mandates-ads-b-in-bars-ads-b-based-airport-fees?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/08/safety-bill-mandates-ads-b-in-bars-ads-b-based-airport-fees?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -2130,72 +2196,6 @@
     "category": "industry",
     "publishedDate": "2026-12-08T10:49:36Z",
     "url": "https://www.aerotime.aero/articles/airline-industry-heading-for-big-squeeze-in-2027-according-to-iata",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "b6613565a7e6",
-    "title": "UK reveals RAF Typhoon shot down drone heading toward aircraft carrier in 2025",
-    "summary": "A Royal Air Force (RAF) Eurofighter Typhoon shot down a drone heading toward the aircraft carrier HMS Prince&#8230; The post UK reveals RAF Typhoon shot down drone heading toward aircraft carrier in 2025 appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-08T09:59:40Z",
-    "url": "https://www.aerotime.aero/articles/raf-typhoon-drone-shootdown-uk-aircraft-carrier",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "d1edd1e9c90f",
-    "title": "The Increasing Boeing 777X List Price That Led To Emirates' Massive $38 Billion Order Total",
-    "summary": "List prices offer convenient headline figures for media and politicians, even if they are divorced from reality.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-08T01:00:18Z",
-    "url": "https://simpleflying.com/increasing-boeing-777x-list-price-led-emirates-massive-38-billion-order-total/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "ddab7a4c9494",
-    "title": "Allegiant plans international flights from US bases by end of 2028",
-    "summary": "Allegiant Air plans to begin flying to international destinations by the end of 2028, starting with winter vacation&#8230; The post Allegiant plans international flights from US bases by end of 2028 appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-08T00:34:39Z",
-    "url": "https://www.aerotime.aero/articles/allegiant-international-flights-sun-country-2028",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "290615762ca9",
-    "title": "2031 Deadline: US Congress Passes Sweeping ADS-B In Mandate 2 Years After DC Crash",
-    "summary": "New federal rules push widespread cockpit visibility upgrades, revised helicopter corridors near airports, and tougher military exemptions.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-07T23:24:17Z",
-    "url": "https://simpleflying.com/2031-deadline-us-congress-ads-b-mandate-2-years-dc-crash/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "04bbc9726d30",
-    "title": "I built a flight training app in a weekend",
-    "summary": "With artificial intelligence making it easier to develop aviation applications, what does that mean for the way we learn to fly?",
-    "source": "AOPA",
-    "category": "training",
-    "publishedDate": "2026-12-07T22:35:06Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/07/i-built-a-flight-training-app-in-a-weekend?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "9d7798db980d",
-    "title": "Why It's Increasingly Difficult For New Pilots To Land Jobs At Airlines Even Though There's Been A Staffing Shortage",
-    "summary": "Finding that first airline job seems almost impossible right now. This is why that is the case",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-07T22:00:18Z",
-    "url": "https://simpleflying.com/why-increasingly-difficult-new-pilots-land-jobs-airlines-staffing-shortage/",
     "airlineTag": null,
     "isBreaking": false
   }
