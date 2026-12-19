@@ -1,5 +1,71 @@
 [
   {
+    "id": "e0b7c87438e4",
+    "title": "Still Testing: Boeing's 777-9s Flew 6 Days Out Of 7 In A Single Week",
+    "summary": "The Boeing 777-9 is set to enter commercial service in 2027.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-19T16:00:17Z",
+    "url": "https://simpleflying.com/boeing-777-9-still-testing-6-days-out-of-7/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "a6b32b8818c2",
+    "title": "Air India\u2019s Massive Airbus A350-1000 Takes Off: Is This US Route Coming?",
+    "summary": "The airline has yet to confirm its A350-1000 destination, but a major US East Coast gateway could be next.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-19T14:00:17Z",
+    "url": "https://simpleflying.com/air-indias-massive-airbus-a350-1000-takes-off-us-route-coming/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "d450e3813f7f",
+    "title": "Why Alaska Airlines Is Betting On The Boeing 787-10 For Its Next 5 Long-Haul Jets",
+    "summary": "In January 2026 Alaska Airlines unveiled the largest aircraft order in the carrier's history: A 110-airplane commitment bringing in 105 Boeing 737-10s (plus options for 35 more) with five Boeing 787 Dreamliners. The latter type Alaska intends to take as the 787-10 variant. Why...",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-19T13:25:17Z",
+    "url": "https://simpleflying.com/video/why-alaska-airlines-is-betting-on-the-boeing-787-10-for-its-next-5-long-haul-jets/",
+    "airlineTag": "Alaska Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "a5e823218af5",
+    "title": "A Closer Look at the ROTOR Act",
+    "summary": "What the legislation means for pilots and operators.",
+    "source": "Flying Magazine",
+    "category": "industry",
+    "publishedDate": "2026-12-19T13:00:00Z",
+    "url": "https://www.flyingmag.com/a-closer-look-at-the-rotor-act/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "a08feeae382d",
+    "title": "United Passengers On Sydney-Bound 787 Spend 10 Hours In Honolulu After Mid-Pacific Diversion",
+    "summary": "The flight ended up reaching Australia at the end of the day as opposed to its planned morning arrival.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-19T12:51:58Z",
+    "url": "https://simpleflying.com/united-airlines-boeing-787-sydney-honolulu-diversion/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "23c79888358b",
+    "title": "Why Frontier Airlines Doesn't Believe In Recline, Even In Brand-New First Class",
+    "summary": "No first class reduces weight and improves capacity.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-19T12:00:18Z",
+    "url": "https://simpleflying.com/why-frontier-airlines-doesnt-believe-in-recline-even-brand-new-first-class/",
+    "airlineTag": "Frontier Airlines",
+    "isBreaking": false
+  },
+  {
     "id": "7c6fa8bef341",
     "title": "FAA Quietly Pushes For More AI In Air Traffic Control As Whistleblower Warns Of Crash Risk",
     "summary": "The technology is already facing claims of confusion, added workloads and safety risks.",
@@ -316,17 +382,6 @@
     "publishedDate": "2026-12-18T10:16:18Z",
     "url": "https://simpleflying.com/canadian-addition-airline-porter-good-fit-oneworld/",
     "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "a08feeae382d",
-    "title": "United Passengers On Sydney-Bound 787 Spend 10 Hours In Honolulu After Mid-Pacific Diversion",
-    "summary": "The flight ended up reaching Australia at the end of the day as opposed to its planned morning arrival.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-18T09:30:03Z",
-    "url": "https://simpleflying.com/united-airlines-boeing-787-sydney-honolulu-diversion/",
-    "airlineTag": "United Airlines",
     "isBreaking": false
   },
   {
@@ -2141,61 +2196,6 @@
     "category": "industry",
     "publishedDate": "2026-12-10T23:33:36Z",
     "url": "https://simpleflying.com/why-airlines-keep-choosing-the-airbus-a321xlr-over-boeing-737-max-10/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "b6a5379b42c8",
-    "title": "AOPA Applauds House Passage of Aviation Mental Health, Medication Bills",
-    "summary": "WASHINGTON\u2014The Aircraft Owners and Pilots Association (AOPA) applauds the House of Representatives' passage of the John A. Hauser Mental Health in Aviation Act and the Aviation Medication Transparency Act. Both bills passed the Senate unanimously in September and now head to t...",
-    "source": "AOPA",
-    "category": "training",
-    "publishedDate": "2026-12-10T23:29:00Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/10/pr-aopa-applauds-house-passage-of-aviation-mental-health-medication-bills?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "8cc38f078af1",
-    "title": "Why Airbus Is Building A350s Faster Than Airlines Can Actually Take Them",
-    "summary": "Airbus is in the process of increasing its A350 production output, but are airlines actually in a position to receive them?",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-10T22:30:18Z",
-    "url": "https://simpleflying.com/airbus-a350-production-deliveries-analysis/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "74a93fb3b08e",
-    "title": "JetBlue reportedly approached Southwest in 2025 about a buyout",
-    "summary": "JetBlue approached Southwest Airlines in 2025 to find out whether Southwest was interested in buying the carrier, but&#8230; The post JetBlue reportedly approached Southwest in 2025 about a buyout appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-10T21:54:17Z",
-    "url": "https://www.aerotime.aero/articles/jetblue-southwest-buyout-approach-2025",
-    "airlineTag": "Southwest Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "6adc33a9ed15",
-    "title": "EASA approves fuel-saving \u2018sharkskin\u2019 for Airbus A330s",
-    "summary": "Airlines can now fit Airbus A330s with a slippery film, as developed by Lufthansa Technik and modeled on&#8230; The post EASA approves fuel-saving \u2018sharkskin\u2019 for Airbus A330s appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-10T21:17:07Z",
-    "url": "https://www.aerotime.aero/articles/easa-approves-aeroshark-film-airbus-a330",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "83d64be382dd",
-    "title": "The Boeing 767 Has Flown For 44 Years & Still Rolls Off The Line As A Tanker",
-    "summary": "The enduring mission of Boeing's first two-pilot widebody jet keeping a historic line open.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-10T21:01:18Z",
-    "url": "https://simpleflying.com/boeing-767-flown-44-years-still-rolls-off-line-tanker/",
     "airlineTag": null,
     "isBreaking": false
   }
