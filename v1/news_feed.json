@@ -1,5 +1,38 @@
 [
   {
+    "id": "7c6fa8bef341",
+    "title": "FAA Quietly Pushes For More AI In Air Traffic Control As Whistleblower Warns Of Crash Risk",
+    "summary": "The technology is already facing claims of confusion, added workloads and safety risks.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-19T11:19:18Z",
+    "url": "https://simpleflying.com/faa-pushes-more-ai-air-traffic-control-whistleblower-crash-risk/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "71621ce4c7f6",
+    "title": "Delta One \"Basic\": It's the Same Seat With Fewer Perks",
+    "summary": "More and more airlines are moving unbundling further up the cabin.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-19T10:15:17Z",
+    "url": "https://simpleflying.com/delta-one-basic-is-same-seat-fewer-perks/",
+    "airlineTag": "Delta Air Lines",
+    "isBreaking": false
+  },
+  {
+    "id": "aa557c3b5b4f",
+    "title": "Emirates Now Expects Zero Boeing 777X Deliveries In 2027 After GE's Engine Fix Fails",
+    "summary": "The Dubai carrier has been forced to rethink its long-awaited fleet expansion.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-19T05:17:55Z",
+    "url": "https://simpleflying.com/emirates-zero-boeing-777x-deliveries-2027-ge-engine-fix-fails/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "1090c9240fd3",
     "title": "8 Business Jets Ranked By Months Late, From Falcon 10X's 48-Month Slip To An On-Time Global 8000",
     "summary": "It isn't just commercial aviation that sees jets being delayed. Private jet developments have also been taking longer than planned.",
@@ -479,7 +512,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-17T20:04:50Z",
-    "url": "https://aopa.org/news-and-media/all-news/2026/december/17/set-goals-to-help-you-soar?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/17/set-goals-to-help-you-soar?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -787,7 +820,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-16T21:47:24Z",
-    "url": "https://aopa.org/news-and-media/all-news/2026/december/16/cyber-concern-arrives-at-the-ga-panel?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/16/cyber-concern-arrives-at-the-ga-panel?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1172,7 +1205,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-15T23:59:00Z",
-    "url": "https://aopa.org/news-and-media/all-news/2026/december/15/training-and-safety-tip-the-perfect-landing?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/15/training-and-safety-tip-the-perfect-landing?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -2118,7 +2151,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-10T23:29:00Z",
-    "url": "https://aopa.org/news-and-media/all-news/2026/december/10/pr-aopa-applauds-house-passage-of-aviation-mental-health-medication-bills?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/10/pr-aopa-applauds-house-passage-of-aviation-mental-health-medication-bills?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -2163,39 +2196,6 @@
     "category": "industry",
     "publishedDate": "2026-12-10T21:01:18Z",
     "url": "https://simpleflying.com/boeing-767-flown-44-years-still-rolls-off-line-tanker/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "77d8ec365c24",
-    "title": "Senate Passes Aircraft Certification Reform Bill",
-    "summary": "Bipartisan legislation would establish timelines for FAA certification of advanced air mobility aircraft.",
-    "source": "AvWeb",
-    "category": "industry",
-    "publishedDate": "2026-12-10T19:17:24Z",
-    "url": "https://avweb.com/aviation-news/senate-pass-aircraft-certification-reform/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "6ac6eeff58de",
-    "title": "Long-Sought Pilot Mental Health Bills Set to Become Law",
-    "summary": "House approves Mental Health in Aviation Act (MHAA) and Aviation Medication Transparency Act (AMTA), which previously passed Senate.",
-    "source": "Flying Magazine",
-    "category": "industry",
-    "publishedDate": "2026-12-10T19:00:00Z",
-    "url": "https://www.flyingmag.com/2-pilot-mental-health-bills-set-to-become-law/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "36e11d59a10e",
-    "title": "This 1956 Cessna 172A Skyhawk Is a Tailwheel-Converted \u2018AircraftForSale\u2019 Top Pick",
-    "summary": "Classic straight-tail workhorse offers adventurous pilots path into backcountry flying.",
-    "source": "Flying Magazine",
-    "category": "industry",
-    "publishedDate": "2026-12-10T18:00:00Z",
-    "url": "https://www.flyingmag.com/this-1956-cessna-172a-skyhawk-is-a-tailwheel-converted-aircraftforsale-top-pick/",
     "airlineTag": null,
     "isBreaking": false
   }
