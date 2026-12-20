@@ -1,5 +1,38 @@
 [
   {
+    "id": "b7f6a2508a77",
+    "title": "Delta A321neo Diverts After Pilots Report Overspeed In Severe Turbulence Over The Atlantic",
+    "summary": "The pilots reported airspeed swings of 30 knots before deciding to turn back to the US.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-20T09:05:05Z",
+    "url": "https://simpleflying.com/delta-airbus-a321neo-diverts-overspeed-severe-turbulence-atlantic/",
+    "airlineTag": "Delta Air Lines",
+    "isBreaking": false
+  },
+  {
+    "id": "684d5925c871",
+    "title": "The Pilot Mix-Up That Can Send Air Traffic Controllers Into Panic Over Flight Hijacking",
+    "summary": "A single transponder mistake can trigger fighter jet scrambles. Discover why squawk 7500 causes such a serious aviation security response.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-20T08:00:17Z",
+    "url": "https://simpleflying.com/pilot-mix-up-send-air-traffic-controllers-panic-flight-hijacking/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "6cc06a6d0f4d",
+    "title": "The FAA Findings That Made It Decide To Ban Airbus A220 Takeoffs In Frozen Fog",
+    "summary": "A220 aircraft may not have experienced direct incidents, but the potential for catastrophe is too large to ignore.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-20T05:00:17Z",
+    "url": "https://simpleflying.com/faa-findings-decide-ban-airbus-a220-takeoffs-frozen-fog/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "aa8da9adaa14",
     "title": "New York-Bound Delta Airbus A330 Diverts To Dallas After Bleed Air Faults Hit Both Engines",
     "summary": "Passengers continued to JFK on a replacement A330, arriving more than 11 hours after the scheduled time.",
@@ -2163,39 +2196,6 @@
     "category": "military",
     "publishedDate": "2026-12-11T15:33:53Z",
     "url": "https://avweb.com/aviation-news/pilot-charged-chinese-military-training/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "142f1836f421",
-    "title": "NTSB Calls for Stronger Helicopter Bird-Strike Standards Following Fatal Hudson River Crash",
-    "summary": "Deadly 2025 collision over New York prompts renewed push for updated FAA safety requirements.",
-    "source": "Flying Magazine",
-    "category": "regulatory",
-    "publishedDate": "2026-12-11T15:00:00Z",
-    "url": "https://www.flyingmag.com/ntsb-calls-for-stronger-helicopter-bird-strike-standards-following-fatal-hudson-river-crash/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "43c00074b8a2",
-    "title": "United Airlines CCO talks about premiumization, AI agent block, A321XLR",
-    "summary": "Speaking at the 2026 CAPA Airlines Leader Summit in Milan on December 11, 2026, United Airlines\u2019 Chief Commercial&#8230; The post United Airlines CCO talks about premiumization, AI agent block, A321XLR appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-11T14:08:51Z",
-    "url": "https://www.aerotime.aero/articles/united-airlines-cco-talks-about-premiumization-ai-agent-block-a321xlr",
-    "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "db397363d3a5",
-    "title": "Textron Aviation delivers 500th Cessna Citation Latitude to LUMINAIR",
-    "summary": "Textron Aviation has delivered its 500th Cessna Citation Latitude executive jet to LUMINAIR, following an order for nine&#8230; The post Textron Aviation delivers 500th Cessna Citation Latitude to LUMINAIR appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-11T13:27:12Z",
-    "url": "https://www.aerotime.aero/articles/textron-aviation-delivers-500th-cessna-citation-latitude-to-luminair",
     "airlineTag": null,
     "isBreaking": false
   }
