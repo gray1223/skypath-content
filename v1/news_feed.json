@@ -1,5 +1,38 @@
 [
   {
+    "id": "aa8da9adaa14",
+    "title": "New York-Bound Delta Airbus A330 Diverts To Dallas After Bleed Air Faults Hit Both Engines",
+    "summary": "Passengers continued to JFK on a replacement A330, arriving more than 11 hours after the scheduled time.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-20T03:29:55Z",
+    "url": "https://simpleflying.com/delta-airbus-airbus-a330-diverts-dallas-bleed-air-faults-engines/",
+    "airlineTag": "Delta Air Lines",
+    "isBreaking": false
+  },
+  {
+    "id": "b081eff19158",
+    "title": "Delta Passenger Flushes Wedding Ring Down A320 Toilet, Leaving Pilots Unsure Of Policy",
+    "summary": "The crew contacted ground operations after the ring entered the A320\u2019s vacuum-powered waste system, leaving its recovery uncertain.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-19T22:50:21Z",
+    "url": "https://simpleflying.com/delta-passenger-wedding-ring-a320-toilet-pilots-policy/",
+    "airlineTag": "Delta Air Lines",
+    "isBreaking": false
+  },
+  {
+    "id": "efbe08800381",
+    "title": "How Much Cheaper Frontier Airlines Really Is Than Delta Once You Add Bag & Seat Fees",
+    "summary": "Low-cost airlines can get close to mainline carriers if you pay for baggage.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-19T21:00:17Z",
+    "url": "https://simpleflying.com/how-much-cheaper-frontier-airlines-really-delta-add-bag-seat-fees/",
+    "airlineTag": "Delta Air Lines",
+    "isBreaking": false
+  },
+  {
     "id": "2ab81e24c4a6",
     "title": "Ryanair Expecting 1st Boeing 737 MAX 10 Delivery In January, CEO Says",
     "summary": "Ryanair has listed the aircraft on 50 summer routes from Stansted, alongside 37 from Dublin Airport.",
@@ -2163,39 +2196,6 @@
     "category": "industry",
     "publishedDate": "2026-12-11T13:27:12Z",
     "url": "https://www.aerotime.aero/articles/textron-aviation-delivers-500th-cessna-citation-latitude-to-luminair",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "7739b275e0d9",
-    "title": "How Pilots Can Bridge the Analog Gap",
-    "summary": "New digital tools and advanced simulators serve as resources to support, rather than complicate, flying.",
-    "source": "Flying Magazine",
-    "category": "training",
-    "publishedDate": "2026-12-11T13:00:00Z",
-    "url": "https://www.flyingmag.com/how-pilots-can-bridge-the-analog-gap/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "9569803fa05b",
-    "title": "France orders new-generation naval cruise missile with range of over 1,000 km",
-    "summary": "France has awarded European missile manufacturer MBDA a contract to develop and produce a new generation of naval&#8230; The post France orders new-generation naval cruise missile with range of over 1,000 km appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-11T11:50:57Z",
-    "url": "https://www.aerotime.aero/articles/france-mbda-mdcn-mk2-naval-cruise-missile",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "ac8cfefdc2aa",
-    "title": "USAF F-16 reportedly lost to friendly fire without a shot being fired",
-    "summary": "A US Air Force F-16 pilot reportedly ejected near the Strait of Hormuz on December 4, 2026, when&#8230; The post USAF F-16 reportedly lost to friendly fire without a shot being fired appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-11T10:14:54Z",
-    "url": "https://www.aerotime.aero/articles/usaf-f16-friendly-fire-loss-no-shots-fired",
     "airlineTag": null,
     "isBreaking": false
   }
