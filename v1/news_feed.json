@@ -1,5 +1,71 @@
 [
   {
+    "id": "32c8be8becb5",
+    "title": "Air Force One's MetLife Arrival Pass Got The Headlines, But The Return Pass Came 8 Minutes After Newark Takeoff",
+    "summary": "How Air Force One flyovers work, and how the US president travels.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-20T21:00:17Z",
+    "url": "https://simpleflying.com/air-force-one-metlife-arrival-pass-headlines-return-pass-came-8-minutes-after-newark-takeoff/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "d564ac29aad1",
+    "title": "Breeze Airways' 8 Busiest Routes In 2026",
+    "summary": "Most of Breeze's busiest routes are to Florida, but the busiest is an unlikely Utah and Orange County pairing.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-20T20:00:17Z",
+    "url": "https://simpleflying.com/breeze-airways-8-busiest-routes-2026/",
+    "airlineTag": "Breeze Airways",
+    "isBreaking": false
+  },
+  {
+    "id": "7ee05e5007a9",
+    "title": "United Restarts 16-Hour Nonstop Route: Here's The Catch For Flyers",
+    "summary": "The airline started the route last winter only but has struggled to attract the passengers.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-20T19:01:02Z",
+    "url": "https://simpleflying.com/united-airlines-restarts-16-hour-nonstop-route-catch-for-flyers/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "f8af68bf4b89",
+    "title": "How Iran Defied Sanctions To Build A Secret Boeing Fleet",
+    "summary": "Smuggling jetliners to Tehran.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-20T18:30:17Z",
+    "url": "https://simpleflying.com/how-iran-defied-sanctions-build-secret-boeing-fleet/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "15593229303c",
+    "title": "How The Airbus A220 Combines Big Jet Comfort With Small Jet Efficiency",
+    "summary": "The A220 was built to sit between the regional and narrowbody airliner markets with a potential stretch taking it deeper into narrowbody territory.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-20T17:00:17Z",
+    "url": "https://simpleflying.com/how-airbus-a220-combines-big-jet-comfort-small-jet-efficiency/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "59be351d37b8",
+    "title": "American Airlines' Airbus A321XLR Expansion: 7 New Routes You Can Fly In 2027",
+    "summary": "Six are long-haul international services, but look out for the one-off East Coast domestic hop.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-20T17:00:17Z",
+    "url": "https://simpleflying.com/american-airlines-a321xlr-expansion-7-new-routes-you-can-fly-2027/",
+    "airlineTag": "American Airlines",
+    "isBreaking": false
+  },
+  {
     "id": "20d8669387ef",
     "title": "Why Horizon Air Keeps Taking Embraer E175s Despite Tariff Threats: Pilot Contracts Leave It No Other New Regional Jet",
     "summary": "The regional subsidiary of Alaska Airlines has taken delivery of the Embraer E175.",
@@ -2130,72 +2196,6 @@
     "category": "industry",
     "publishedDate": "2026-12-12T00:01:17Z",
     "url": "https://simpleflying.com/how-many-pilots-age-out-cockpits-us-year/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "4a55a36aa65d",
-    "title": "42 Inches Of Pitch: Inside This Transpacific Airline's Breathtaking Premium Economy Cabin",
-    "summary": "This Taiwan-based carrier operates a variety of routes across the Pacific.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-11T22:31:18Z",
-    "url": "https://simpleflying.com/transpacific-airline-inside-breathtaking-premium-economy-cabin-guide/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "cf46a87799c1",
-    "title": "What Are The Benefits Of Flying Singapore Airlines Business Class?",
-    "summary": "A closer look at one of the most polished premium products in the world of global aviation.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-11T22:31:18Z",
-    "url": "https://simpleflying.com/benefits-of-singapore-airlines-business-class/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "fe93f915848b",
-    "title": "US Senate Votes To End FAA\u2019s Supersonic Flight Ban Imposed 53 Years Ago",
-    "summary": "The Senate's historic vote could pave the way for supersonic domestic flights and dramatically shorter journeys across the United States.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-11T21:35:13Z",
-    "url": "https://simpleflying.com/us-senate-votes-end-faa-supersonic-ban-imposed-53-years-ago/",
-    "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "30579e49b14f",
-    "title": "Episode 313: United Airlines Flight Diverts 3 Times, flydubai's Latest Order & More",
-    "summary": "Join Tom & Channing for the latest aviation hot topics.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-11T21:28:18Z",
-    "url": "https://simpleflying.com/podcast-313/",
-    "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "6176d890fd65",
-    "title": "Somali military helicopter crashes after supply flight, killing all 13 aboard",
-    "summary": "A Somali National Army helicopter crashed in southern Somalia on December 11, 2026, killing all 13 people aboard&#8230; The post Somali military helicopter crashes after supply flight, killing all 13 aboard appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-11T20:56:21Z",
-    "url": "https://www.aerotime.aero/articles/somalia-bell-412-helicopter-crash-baidoa",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "0e7b882e5e2c",
-    "title": "Textron Delivers 500th Citation Latitude",
-    "summary": "The aircraft is the first of nine Latitudes ordered by European charter operator Luminair.",
-    "source": "AvWeb",
-    "category": "industry",
-    "publishedDate": "2026-12-11T20:06:16Z",
-    "url": "https://avweb.com/aviation-news/textron-delivers-500th-citation-latitude/",
     "airlineTag": null,
     "isBreaking": false
   }
