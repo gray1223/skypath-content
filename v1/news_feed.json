@@ -1,5 +1,60 @@
 [
   {
+    "id": "20d8669387ef",
+    "title": "Why Horizon Air Keeps Taking Embraer E175s Despite Tariff Threats: Pilot Contracts Leave It No Other New Regional Jet",
+    "summary": "The regional subsidiary of Alaska Airlines has taken delivery of the Embraer E175.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-20T16:00:17Z",
+    "url": "https://simpleflying.com/horizon-air-keeps-taking-embraer-e175s-tariff-threats-pilot-contracts-leave-no-other-new-regional-jet/",
+    "airlineTag": "Alaska Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "9a6b0e61bd20",
+    "title": "The US Air Force Still Flies 76 B-52s More Than 70 Years After Its 1st Flight",
+    "summary": "The B-52 could fly until 2052, but can the US Air Force overcome modernization delays and costs to keep the 70-year-old bomber airborne?",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-20T15:00:17Z",
+    "url": "https://simpleflying.com/usaf-still-flies-76-b-52-more-than-70-years-1st-flight/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "7ae8695e026f",
+    "title": "10,500+ Miles: Europe\u2019s 10 Longest Nonstop Flights In 2027, Including 2 New Routes",
+    "summary": "These long-haul marathons link destinations both to the east and west of Europe.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-20T14:00:17Z",
+    "url": "https://simpleflying.com/10500-miles-europes-10-longest-nonstop-flights-in-2027/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "3a0e2ed22fc6",
+    "title": "Lawsuit: Alaska Airlines Fliers Suffer Life-Threatening Reaction To Nut-Free-Claimed Meal",
+    "summary": "Alaska Airlines is facing a lawsuit after two crew members allegedly told two highly allergic passengers that the pasta salad was nut-free. The incident occurred on Alaska Airlines flight 355, a nonstop international service from Keflavik International in Iceland to Seattle-Ta...",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-20T13:31:18Z",
+    "url": "https://simpleflying.com/video/lawsuit-alaska-airlines-fliers-suffer-life-threatening-reaction-to-nut-free-claimed-meal/",
+    "airlineTag": "Alaska Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "c5e538edbaef",
+    "title": "Boeing's 30 Stored 777X Jets Need Years Of Rework Before Airlines Get Them",
+    "summary": "30 Boeing 777X jets are built, stored, and not going anywhere for years.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-20T12:30:17Z",
+    "url": "https://simpleflying.com/boeing-30-stored-777x-jets-need-years-rework-before-airlines-get-them/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "b7f6a2508a77",
     "title": "Delta A321neo Diverts After Pilots Report Overspeed In Severe Turbulence Over The Atlantic",
     "summary": "The pilots reported airspeed swings of 30 knots before deciding to turn back to the US.",
@@ -2141,61 +2196,6 @@
     "category": "industry",
     "publishedDate": "2026-12-11T20:06:16Z",
     "url": "https://avweb.com/aviation-news/textron-delivers-500th-citation-latitude/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "019fe995411d",
-    "title": "Global 8000 Gains Three More Certifications",
-    "summary": "Bombardier\u2019s ultra-long-range business jet is now certified in Brazil, the United Kingdom and India.",
-    "source": "AvWeb",
-    "category": "industry",
-    "publishedDate": "2026-12-11T19:19:08Z",
-    "url": "https://avweb.com/aviation-news/global-8000-gains-three-more-certification/",
-    "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "71b0575ae916",
-    "title": "Dry Weather Linked to Propeller Separation Accident",
-    "summary": "British investigators focused on the effects of prolonged dry weather on wooden propellers following a June accident.",
-    "source": "AvWeb",
-    "category": "training",
-    "publishedDate": "2026-12-11T17:44:35Z",
-    "url": "https://avweb.com/flight-safety/dry-weather-propeller-separation-accident/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "bc5bac78d54d",
-    "title": "Runway SAFE-T Act Passes Senate",
-    "summary": "Legislation would expand federal funding eligibility for airport surface safety technology and address ground vehicle driver training.",
-    "source": "AvWeb",
-    "category": "industry",
-    "publishedDate": "2026-12-11T16:56:55Z",
-    "url": "https://avweb.com/aviation-news/runway-safe-t-act-passes-senate/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "96e1d9f6330f",
-    "title": "Senate Passes Supersonic Aviation Modernization Act",
-    "summary": "The legislation would require the FAA to establish noise-based certification standards for civil supersonic aircraft.",
-    "source": "AvWeb",
-    "category": "industry",
-    "publishedDate": "2026-12-11T16:03:49Z",
-    "url": "https://avweb.com/aviation-news/senate-supersonic-aviation-modernizati-act/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "da0bcefa59e5",
-    "title": "Former Fighter Pilot Charged Over Chinese Military Training",
-    "summary": "U.S. prosecutors allege the retired Ecuadorian Air Force pilot received $23,000 a month to train Chinese military aviators.",
-    "source": "AvWeb",
-    "category": "military",
-    "publishedDate": "2026-12-11T15:33:53Z",
-    "url": "https://avweb.com/aviation-news/pilot-charged-chinese-military-training/",
     "airlineTag": null,
     "isBreaking": false
   }
