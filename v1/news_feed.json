@@ -1,12 +1,122 @@
 [
   {
+    "id": "a29dda04ac37",
+    "title": "Sticky Notes: Pilot Recalls the Air Force\u2019s Bone-Cranium Award",
+    "summary": "There are ways to promote flying safety culture without shame.",
+    "source": "Flying Magazine",
+    "category": "industry",
+    "publishedDate": "2026-12-23T13:00:00Z",
+    "url": "https://www.flyingmag.com/sticky-notes-pilot-recalls-the-air-forces-bone-cranium-award/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "ea1ad9302eb4",
+    "title": "Court Throws Out 5 Airlines' Reagan National Route Awards After Frontier Challenge",
+    "summary": "A court has thrown out the awards behind five Reagan National routes, forcing the DOT to decide again who gets them.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-23T12:00:18Z",
+    "url": "https://simpleflying.com/20court-throws-reagan-route-awards-frontier-challenge/",
+    "airlineTag": "Frontier Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "a9ed9bf03144",
+    "title": "Qatar Airways Cargo unveils new Boeing 777 Freighter in special Aerospace livery",
+    "summary": "Qatar Airways Cargo has taken delivery of a new Boeing 777 Freighter featuring a special livery that promotes&#8230; The post Qatar Airways Cargo unveils new Boeing 777 Freighter in special Aerospace livery appeared first on AeroTime.",
+    "source": "AeroTime",
+    "category": "industry",
+    "publishedDate": "2026-12-23T11:57:40Z",
+    "url": "https://www.aerotime.aero/articles/qatar-airways-cargo-unveils-new-boeing-777-freighter-in-special-aerospace-livery",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "54ee93138312",
+    "title": "An Interview With A Rolls-Royce Boeing 787 Pilot: How To Fly The Boeing 787 Like A Pro",
+    "summary": "A Rolls-Royce 787 test pilot explains thrust management, fuel efficiency and Trent 1000 engine durability.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-23T11:30:57Z",
+    "url": "https://simpleflying.com/rolls-royce-boeing-787-pilot-interview/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "d58630b743c8",
+    "title": "Fatal accidents involving US amateur-built aircraft fall to record low in FY2026",
+    "summary": "Fatal accidents involving amateur-built aircraft in the United States fell to their lowest level on record in the&#8230; The post Fatal accidents involving US amateur-built aircraft fall to record low in FY2026 appeared first on AeroTime.",
+    "source": "AeroTime",
+    "category": "industry",
+    "publishedDate": "2026-12-23T10:24:32Z",
+    "url": "https://www.aerotime.aero/articles/fatal-accidents-involving-us-amateur-built-aircraft-fall-to-record-low-in-fy2026",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "ed3ae93a069a",
+    "title": "Alaska & Hawaiian Pilots Reject Deal Paying Top Captains Almost $500 An Hour",
+    "summary": "The wider Alaska Air Group says that it is committed to finding a practical long-term solution to the wage war.",
+    "source": "Simple Flying",
+    "category": "pay",
+    "publishedDate": "2026-12-23T09:47:36Z",
+    "url": "https://simpleflying.com/alaska-hawaiian-pilots-reject-deal-captains-almost-500-hour/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "20a48991dc56",
+    "title": "A 5th Freedom Boeing 787, 737 MAX & Dash 8: My Adventure Flying With Ethiopian Airlines",
+    "summary": "Ethiopian Airlines is now the largest and most connected airline in Africa although flying internationally and domestically are very different affairs",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-23T09:00:17Z",
+    "url": "https://simpleflying.com/ethiopian-airlines-flight-review/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "d04192bded6b",
+    "title": "Largest US airlines by capacity in 2026: United tops the ranking",
+    "summary": "US airlines are likely anticipating another challenging year as they scramble to deal with increased fuel prices, resulting&#8230; The post Largest US airlines by capacity in 2026: United tops the ranking appeared first on AeroTime.",
+    "source": "AeroTime",
+    "category": "industry",
+    "publishedDate": "2026-12-23T09:00:00Z",
+    "url": "https://www.aerotime.aero/articles/largest-us-airlines-capacity-2026-united-american-delta",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "fc6901b57a38",
+    "title": "Watch: United 737 Pilots Abort Las Vegas Landing As Crosswind Tips Wing Toward Runway",
+    "summary": "The aircraft bounced and its wingtip came dangerously close to the runway.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-23T08:03:35Z",
+    "url": "https://simpleflying.com/united-airlines-boeing-737-pilots-abort-las-vegas-landing-crosswind/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "d02d2ab359ba",
+    "title": "How Much A Boeing 787 Dreamliner Flight Costs Per Hour For Airlines",
+    "summary": "How much does a Boeing 787-9 cost per hour? Fuel prices, maintenance and ownership costs reveal why the figure can reach $22,000.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-23T06:00:17Z",
+    "url": "https://simpleflying.com/how-much-boeing-787-dreamliner-flight-costs-hour-airlines/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "25867fe844aa",
     "title": "What the ROTOR Act means for GA",
     "summary": "The Rotorcraft Operations Transparency and Oversight Reform (ROTOR) Act&mdash;a long-awaited aviation safety bill&mdash;is poised to become law after it received overwhelming congressional approval. While much of the focus has been on the implications for the airlines and mili...",
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-23T00:01:38Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/22/what-the-rotor-act-means-for-ga?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/22/what-the-rotor-act-means-for-ga?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -39,7 +149,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-22T23:01:00Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/22/training-and-safety-tip-use-caution-after-maintenance?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/22/training-and-safety-tip-use-caution-after-maintenance?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -358,7 +468,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-22T01:48:45Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/21/florida-pilots-lead-effort-to-reopen-everglades-airport?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/21/florida-pilots-lead-effort-to-reopen-everglades-airport?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -380,7 +490,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-21T22:01:59Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/21/pilots-criticize-50-landing-fee-proposal-in-austin?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/21/pilots-criticize-50-landing-fee-proposal-in-austin?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1381,7 +1491,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-17T22:10:00Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/17/pr-aopa-air-safety-institute-releases-accident-case-study-mayday-over-miami?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/17/pr-aopa-air-safety-institute-releases-accident-case-study-mayday-over-miami?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1469,7 +1579,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-17T20:04:50Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/17/set-goals-to-help-you-soar?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/17/set-goals-to-help-you-soar?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1766,7 +1876,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-16T22:07:00Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/16/pr-aopa-statement-on-house-passage-of-rotor-act?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/16/pr-aopa-statement-on-house-passage-of-rotor-act?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1788,7 +1898,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-16T21:47:24Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/16/cyber-concern-arrives-at-the-ga-panel?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/16/cyber-concern-arrives-at-the-ga-panel?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -2087,116 +2197,6 @@
     "publishedDate": "2026-12-16T11:04:53Z",
     "url": "https://www.aerotime.aero/articles/boeing-delivers-first-737-7-max-southwest-airlines-delay",
     "airlineTag": "Southwest Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "9d38c2ed6a71",
-    "title": "Korean Air obtains integrated AOC ahead of full takeover of Asiana Airlines",
-    "summary": "Korean Air has received an Air Operator Certificate (AOC) for its integrated operations with recently acquired subsidiary Asiana&#8230; The post Korean Air obtains integrated AOC ahead of full takeover of Asiana Airlines appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-16T10:38:52Z",
-    "url": "https://www.aerotime.aero/articles/korean-air-obtains-integrated-aoc-ahead-of-full-takeover-of-asiana-airlines",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "25a4ba2448f5",
-    "title": "7 Airports With The World's Longest Commercial Runways In Operation",
-    "summary": "Seven runways, and seven very different reasons they had to be built this long.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-16T10:15:17Z",
-    "url": "https://simpleflying.com/worlds-seven-longest-commercial-runways/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "c3d30b4553f6",
-    "title": "Every Airline Flying To Santa's Home Airport This December: See Full List",
-    "summary": "Rovaniemi Airport welcomed 239 arrivals in early December, with Finnair, Ryanair and easyJet leading Santa's seasonal air rush.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-16T09:00:17Z",
-    "url": "https://simpleflying.com/airlines-flying-to-rovaniemi-santa-airport-december/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "db60558d8c7d",
-    "title": "Austrian Airlines' 16-Hour Nonstop Flights To Australia: Do They Make Sense?",
-    "summary": "The existing Vienna-Perth market is absolutely tiny...",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-16T08:00:17Z",
-    "url": "https://simpleflying.com/austrian-airlines-16-hour-nonstop-flights-to-australia/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "2b99e6579e35",
-    "title": "Ryanair quits A4E in dispute with Lufthansa and Air France-KLM",
-    "summary": "Ryanair announced its departure from Airlines for Europe (A4E) on December 15, 2026, following a dispute with Lufthansa&#8230; The post Ryanair quits A4E in dispute with Lufthansa and Air France-KLM appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-16T07:35:52Z",
-    "url": "https://www.aerotime.aero/articles/ryanair-quits-a4e-eu-airline-ownership-dispute",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "3266d44383e6",
-    "title": "Southwest Takes Delivery Of First Boeing 737 MAX 7 After 7-Year Wait",
-    "summary": "The MAX 7 is ready for its March 11 debut at Southwest.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-16T00:16:14Z",
-    "url": "https://simpleflying.com/southwest-delivery-1st-boeing-737-max-7-7-year-wait/",
-    "airlineTag": "Southwest Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "2ebf506d79d5",
-    "title": "Why Late Generation Embraer E175 Winglets Are Completely Different Compared To Early Models & The E170",
-    "summary": "Heavy US demand and strict regional fleet limits helped shape an upgrade whose most visible clue sits at each wingtip.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-16T00:00:17Z",
-    "url": "https://simpleflying.com/why-late-generation-emberaer-e175-winglets-completely-different-early-models-e170/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "90ee07fd80cb",
-    "title": "Training and Safety Tip: The perfect landing",
-    "summary": "My plan was to spend an hour in the pattern, focusing on landings. This might sound like something a student pilot would do, rather than a relaxing weekend activity for a 45-year veteran of flight who&mdash;literally&mdash;can't count how many times he's landed an airplane.",
-    "source": "AOPA",
-    "category": "training",
-    "publishedDate": "2026-12-15T23:59:00Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/15/training-and-safety-tip-the-perfect-landing?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "5faf46abefcd",
-    "title": "Trump backs F-35 sale to Turkey after S-400 pledge",
-    "summary": "US President Donald Trump promised Turkey quick delivery of Lockheed Martin F-35 fighter jets, a day after saying&#8230; The post Trump backs F-35 sale to Turkey after S-400 pledge appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-15T22:26:34Z",
-    "url": "https://www.aerotime.aero/articles/trump-turkey-f-35-sale-s-400-pledge",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "781e95d383f0",
-    "title": "United Airlines Opens Massive 25,000-Square-Foot Lounge With Its Largest-Ever Outdoor Terrace",
-    "summary": "United's largest San Francisco United Club features 500 seats and a sprawling outdoor terrace with panoramic airfield views.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-15T22:07:43Z",
-    "url": "https://simpleflying.com/united-airlines-opens-25000-foot-lounge-largest-outdoor-terrace/",
-    "airlineTag": "United Airlines",
     "isBreaking": false
   }
 ]
