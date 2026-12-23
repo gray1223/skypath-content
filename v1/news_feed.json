@@ -11,6 +11,28 @@
     "isBreaking": false
   },
   {
+    "id": "2791e8c0c290",
+    "title": "Why Delta Air Lines Flies Both Airbus A220 Variants When It Could Theoretically Survive With Just 1",
+    "summary": "The A220 has found a comfortable home at Delta Air Lines, with both variants featuring for the airline",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-23T00:00:17Z",
+    "url": "https://simpleflying.com/why-delta-airlines-flies-both-airbus-a220-variants-theoretically-surive-just-1/",
+    "airlineTag": "Delta Air Lines",
+    "isBreaking": false
+  },
+  {
+    "id": "62d1a9fdb368",
+    "title": "FAA Moves To Force Flight Cuts At San Diego Airport Ahead Of Summer 2027",
+    "summary": "Proposed schedule reductions could force major carriers to scale back summer services at the capacity-constrained Southern California airport.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-22T23:09:29Z",
+    "url": "https://simpleflying.com/faa-flight-cuts-san-diego-airport-summer-2027/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "a066dd6c9c20",
     "title": "Training and Safety Tip: Use caution after maintenance",
     "summary": "Flying an airplane fresh out of maintenance is a time to be extra vigilant&mdash;from flight planning to tiedown. Consider asking another pilot to fly with you. If a situation were to arise, it&rsquo;s better to have another pilot with you so you can work together, rather than...",
@@ -2175,28 +2197,6 @@
     "publishedDate": "2026-12-15T22:07:43Z",
     "url": "https://simpleflying.com/united-airlines-opens-25000-foot-lounge-largest-outdoor-terrace/",
     "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "001df4afe464",
-    "title": "Nearly Half? The Percentage Regional Jets Fly Of All US Domestic Departures",
-    "summary": "Regional jets are vital for US aviation and connectivity across all states.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-15T22:00:19Z",
-    "url": "https://simpleflying.com/percentage-regional-jets-fly-all-us-domestic-departures/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "e77c68df0b42",
-    "title": "Search for Missing Airplane in New Hampshire Enters Second Day",
-    "summary": "Piper Cherokee Archer was scheduled to land at Berlin Regional Airport Sunday but never arrived.",
-    "source": "Flying Magazine",
-    "category": "industry",
-    "publishedDate": "2026-12-15T22:00:00Z",
-    "url": "https://www.flyingmag.com/missing-airplane-nh-search-and-rescue-piper-pa28/",
-    "airlineTag": null,
     "isBreaking": false
   }
 ]
