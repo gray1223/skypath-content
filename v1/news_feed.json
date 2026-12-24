@@ -1,5 +1,38 @@
 [
   {
+    "id": "dbd305e1bb2e",
+    "title": "The most memorable (and forgettable) Christmas aircraft liveries and designs",
+    "summary": "Special themed liveries have become an important mainstay of the aviation industry, with airlines keen to promote their&#8230; The post The most memorable (and forgettable) Christmas aircraft liveries and designs appeared first on AeroTime.",
+    "source": "AeroTime",
+    "category": "industry",
+    "publishedDate": "2026-12-24T04:01:00Z",
+    "url": "https://www.aerotime.aero/articles/christmas-themed-liveries-festive",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "0749ad50d154",
+    "title": "I Found The Remains Of American WWII Aircraft On A Remote Pacific Island",
+    "summary": "Micronesia's far flung Yap Island is home to lost US fighter, dive bomber, and bomber wrecks side-by-side with WWII Japanese wrecks in the jungle.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-24T00:00:18Z",
+    "url": "https://simpleflying.com/remains-of-american-wwii-aircraft-on-a-remote-pacific-island/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "d5c3346e0cc6",
+    "title": "Texas LSA Owners Can Train to Maintain Own Aircraft",
+    "summary": "Light Sport Repairman Training Center offers 10-week course that leads to FAA certificate application.",
+    "source": "Flying Magazine",
+    "category": "industry",
+    "publishedDate": "2026-12-23T23:42:57Z",
+    "url": "https://www.flyingmag.com/texas-lsa-owners-train-maintain-own-aircraft/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "7866b1cea82b",
     "title": "JetBlue Will Reportedly Give 25 Employees $10,000 For Not Missing A Shift Over The Holidays",
     "summary": "JetBlue is reportedly offering employees a share of $250,000 to keep its holiday flight schedule running smoothly.",
@@ -2164,39 +2197,6 @@
     "publishedDate": "2026-12-16T19:00:19Z",
     "url": "https://simpleflying.com/where-southwest-airlines-is-flying-next-10-new-international-routes-in-2027/",
     "airlineTag": "Southwest Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "3d476a275cc0",
-    "title": "Modified DHC-2 Turbo-Beaver Gets FAA STC",
-    "summary": "Supplemental type certification clears Valdor\u2019s converted aircraft for deliveries to U.S. customers.",
-    "source": "Flying Magazine",
-    "category": "industry",
-    "publishedDate": "2026-12-16T19:00:00Z",
-    "url": "https://www.flyingmag.com/modified-dhc-2-turbo-beaver-turboprop-faa-stc/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "39b071b27c13",
-    "title": "American Airlines Restarts 9-Hour Route After 19 Years: See Map Now",
-    "summary": "This will be its second nonstop route to Hawaii from its third busiest hub.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-16T17:00:18Z",
-    "url": "https://simpleflying.com/american-airlines-restarts-9-hour-route-after-19-years/",
-    "airlineTag": "American Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "c021972753a8",
-    "title": "2 ATCs Fired for Leaving LaGuardia Tower Before Fatal Collision",
-    "summary": "Four other controllers terminated for time card fraud, Transportation Department says, prompting audit of FAA.",
-    "source": "Flying Magazine",
-    "category": "industry",
-    "publishedDate": "2026-12-16T17:00:00Z",
-    "url": "https://www.flyingmag.com/2-atcs-fired-laguardia-airport-runway-collision/",
-    "airlineTag": null,
     "isBreaking": false
   }
 ]
