@@ -1,5 +1,16 @@
 [
   {
+    "id": "41bed7a0a4b6",
+    "title": "The Boeing 787 Dreamliner Was Introduced 15 Years Ago, But It Is Still Opening Up New Global Routes For Airlines",
+    "summary": "How Boeing's next-generation widebody still reigns supreme a decade and a half after launch.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-25T00:00:17Z",
+    "url": "https://simpleflying.com/787-dreamliner-introduced-15-years-ago-still-opening-new-global-routes-airlines/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "39c903d640ec",
     "title": "The Boeing 777X Isn\u2019t A Military Jet, But Its 11-Foot Showstoppers Share Roots With The US\u2019 True Strike Fighter",
     "summary": "A closer look at the connection between the world's largest twinjet and American air power.",
@@ -2186,17 +2197,6 @@
     "publishedDate": "2026-12-17T14:28:07Z",
     "url": "https://www.aerotime.aero/articles/philippine-airlines-returns-to-india-launching-nonstop-delhi-and-mumbai-flights",
     "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "38990b638941",
-    "title": "ROTOR Act clears Congress as DCA crash families thank all \u2018who stood beside us\u2019",
-    "summary": "The United States Congress has cleared aviation safety legislation drafted to address the failings that led to the&#8230; The post ROTOR Act clears Congress as DCA crash families thank all \u2018who stood beside us\u2019 appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-17T12:21:35Z",
-    "url": "https://www.aerotime.aero/articles/rotor-act-clears-congress-dca-midair-crash-families-victims",
-    "airlineTag": "United Airlines",
     "isBreaking": false
   }
 ]
