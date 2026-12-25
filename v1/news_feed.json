@@ -1,5 +1,104 @@
 [
   {
+    "id": "9fea81e4a3a3",
+    "title": "Southwest Airlines CEO Solves Passenger's Chicago Midway Problem Minutes After A Cold Email",
+    "summary": "Southwest Airlines CEO Bob Jordan personally intervened after a frustrated passenger emailed him just two days before Christmas.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-25T21:49:47Z",
+    "url": "https://simpleflying.com/southwest-airlines-ceo-solves-passengers-chicago-midway-problem-minutes-cold-email/",
+    "airlineTag": "Southwest Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "d990ccdcd12f",
+    "title": "2 In 1 Day: Delta Air Lines Airbus A321neo Suffers Engine Issue Prompting Return To Minneapolis",
+    "summary": "The Anchorage-bound jet was back on the ground within 30 minutes, hours after another Delta A321neo slid off a taxiway.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-25T21:22:54Z",
+    "url": "https://simpleflying.com/delta-air-lines-airbus-a321neo-engine-issue-return-minneapolis/",
+    "airlineTag": "Delta Air Lines",
+    "isBreaking": false
+  },
+  {
+    "id": "5200fb8cc0cf",
+    "title": "The $4 Billion Bet Dallas/Fort Worth & American Airlines Are Putting On Their New Terminal F",
+    "summary": "Why the Lone Star State's mega-hub is getting even more super-sized.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-25T21:00:18Z",
+    "url": "https://simpleflying.com/the-4-billion-bet-dallas-fort-worth-american-airlines-putting-new-terminal-f/",
+    "airlineTag": "American Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "e20f3f7a1d1c",
+    "title": "JetBlue Is Only Launching 3 International Routes In 2027: Here\u2019s What It\u2019s Doing Instead",
+    "summary": "Caribbean and Latin American markets dominate JetBlue\u2019s international schedule, while its busiest routes connect New York with the Dominican Republic.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-25T19:30:17Z",
+    "url": "https://simpleflying.com/jetblue-is-only-launching-3-international-routes-in-2027/",
+    "airlineTag": "JetBlue Airways",
+    "isBreaking": false
+  },
+  {
+    "id": "de20a72eebb0",
+    "title": "EASA Identifies Top 10 Aviation Safety Priorities for 2027",
+    "summary": "The European regulator has identified inadvertent flight into instrument conditions, satellite navigation interference and drone conflicts among its highest-priority safety concerns.",
+    "source": "AvWeb",
+    "category": "industry",
+    "publishedDate": "2026-12-25T19:26:00Z",
+    "url": "https://avweb.com/aviation-news/easa-top-10-aviation-safety-priorities/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "2016421ad50c",
+    "title": "\u201cIn The Cockpit By Myself\u201d: United Airlines Captain Lands Airbus A321neo After FO Incapacitation",
+    "summary": "The first officer later recovered enough to resume duties, while the aircraft continued to Denver without a diversion.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-25T19:22:31Z",
+    "url": "https://simpleflying.com/united-airlines-captain-lands-airbus-a321neo-fo-incapacitation/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "c555fb3254b6",
+    "title": "Why The Navy Cancelled A V-22 Osprey Review Over Gearbox Bearings, Delaying Its Formal Evaluation",
+    "summary": "Unraveling the story behind the latest trouble with the notorious tiltrotor.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-25T19:00:17Z",
+    "url": "https://simpleflying.com/why-navy-canceled-v-22-osprey-review-gearbox-bearings-delay-formal-evaluation/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "b25c39699db6",
+    "title": "Revised FAA Aeronautical Information Manual Takes Effect",
+    "summary": "The updated manual addresses visual separation, instrument approach procedures, GPS interference notices and Class C airspace information.",
+    "source": "AvWeb",
+    "category": "industry",
+    "publishedDate": "2026-12-25T16:17:00Z",
+    "url": "https://avweb.com/aviation-news/revised-faa-aim-takes-effect/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "67120f61df2c",
+    "title": "NASA Seeks Proposals for Advanced Aircraft Flight Testing",
+    "summary": "The agency plans to award multiple research contracts covering emerging aircraft designs and propulsion technologies.",
+    "source": "AvWeb",
+    "category": "industry",
+    "publishedDate": "2026-12-25T14:08:00Z",
+    "url": "https://avweb.com/aviation-news/nasa-seeks-proposals-advanced-flight-test/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "ccef83f935df",
     "title": "United First Officer Becomes Incapacitated In Flight",
     "summary": "The captain requested assistance from a flight attendant before landing in Denver.",
@@ -2097,105 +2196,6 @@
     "category": "industry",
     "publishedDate": "2026-12-17T18:30:00Z",
     "url": "https://www.flyingmag.com/this-1973-piper-piper-pa-31-350-chieftain-is-a-long-range-extra-large-aircraftforsale-top-pick/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "2a893b356742",
-    "title": "Breeze Airways Drops & Suspends 14 Routes This Winter: See Full List",
-    "summary": "While they all operated last winter, they've either now been dropped or become seasonal...",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-17T18:00:18Z",
-    "url": "https://simpleflying.com/breeze-airways-drops-suspends-14-routes-this-winter-see-full-list/",
-    "airlineTag": "Breeze Airways",
-    "isBreaking": false
-  },
-  {
-    "id": "b2acb3698f82",
-    "title": "World's Fastest Private Jet: Lufthansa Technik Buys 6 Bombardier Global 8000s For German Air Force",
-    "summary": "The company has procured the business jets to update Germany's VIP transport",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-17T17:42:11Z",
-    "url": "https://simpleflying.com/lufthansa-technik-buys-bombardier-global-8000-german-air-force/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "6740e897c383",
-    "title": "Air Canada's New Airbus A350-1000 Unlocks Routes Its Boeing 777-300ER Could Never Fly Nonstop",
-    "summary": "The jet promises to break the barriers of ultra-long-haul flight, opening up new routes and transforming the passenger experience.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-17T17:39:04Z",
-    "url": "https://simpleflying.com/air-canada-airbus-a350-1000-unlocks-routes-boeing-777-300er-could-never-fly-nonstop/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "de9e90584af6",
-    "title": "Flexjet Takes Delivery of First Embraer Praetor 500E",
-    "summary": "Private jet operator is fleet launch customer for both next-generation business jets, unveiled in February.",
-    "source": "Flying Magazine",
-    "category": "industry",
-    "publishedDate": "2026-12-17T17:30:00Z",
-    "url": "https://www.flyingmag.com/flexjet-1st-delivery-embraer-praetor-500e-jet/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "6f25df8ef1bc",
-    "title": "Boeing Secures 2nd US 777X Order As UPS Commits To 12 777-8s",
-    "summary": "UPS becomes Boeing's second US 777X customer, ordering 12 next-generation freighters and pushing global 777-8F orders beyond 100.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-17T17:28:34Z",
-    "url": "https://simpleflying.com/ups-boeing-777x-order/",
-    "airlineTag": "UPS Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "85bebf7361d1",
-    "title": "Germany orders six Bombardier Global 8000 jets for government fleet",
-    "summary": "Lufthansa Technik has ordered six Bombardier Global 8000 business jets for the German Air Force\u2019s Special Air Mission&#8230; The post Germany orders six Bombardier Global 8000 jets for government fleet appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-17T16:20:58Z",
-    "url": "https://www.aerotime.aero/articles/germany-bombardier-global-8000-government-fleet",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "813a924c3cc4",
-    "title": "UPS places order for 20 B777 and B777-8 freighter aircraft",
-    "summary": "Logistics giant UPS has placed an order for 20 B777&#8211;family cargo aircraft, the planemaker said in a statement&#8230; The post UPS places order for 20 B777 and B777-8 freighter aircraft appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-17T16:09:56Z",
-    "url": "https://www.aerotime.aero/articles/ups-places-order-for-20-b777-and-b777-8-freighter-aircraft",
-    "airlineTag": "UPS Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "a58b9938134c",
-    "title": "Congress Passes ROTOR Act Nearly 2 Years After D.C. Midair Tragedy",
-    "summary": "Aviation safety legislation mandates use of ADS-B In for aircraft required to broadcast ADS-B Out, including those in military.",
-    "source": "Flying Magazine",
-    "category": "training",
-    "publishedDate": "2026-12-17T15:56:45Z",
-    "url": "https://www.flyingmag.com/congress-rotor-act-2-years-after-dca-fatal-crash/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "a482063d05bf",
-    "title": "FAA Reestablishes Key Aviation Policy Committee",
-    "summary": "Rulemaking advisory board provides advice and recommendations on wide range of industry policy areas.",
-    "source": "Flying Magazine",
-    "category": "industry",
-    "publishedDate": "2026-12-17T15:00:00Z",
-    "url": "https://www.flyingmag.com/faa-reestablishes-aviation-rulemaking-advisory/",
     "airlineTag": null,
     "isBreaking": false
   }
