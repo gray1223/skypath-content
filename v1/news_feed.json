@@ -1,5 +1,27 @@
 [
   {
+    "id": "ccef83f935df",
+    "title": "United First Officer Becomes Incapacitated In Flight",
+    "summary": "The captain requested assistance from a flight attendant before landing in Denver.",
+    "source": "AvWeb",
+    "category": "industry",
+    "publishedDate": "2026-12-25T13:05:00Z",
+    "url": "https://avweb.com/aviation-news/united-first-officer-incapacitated/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "4f930f23e1d1",
+    "title": "50 American Airlines Passengers Give Up Seats On Shanghai Flight After Offers Hit $8,000",
+    "summary": "Passengers were promised hotel stays and next-day seats, but faced further delays getting to China.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-25T09:00:17Z",
+    "url": "https://simpleflying.com/american-airlines-50-passengers-seats-shanghai-flight-8000/",
+    "airlineTag": "American Airlines",
+    "isBreaking": false
+  },
+  {
     "id": "41bed7a0a4b6",
     "title": "The Boeing 787 Dreamliner Was Introduced 15 Years Ago, But It Is Still Opening Up New Global Routes For Airlines",
     "summary": "How Boeing's next-generation widebody still reigns supreme a decade and a half after launch.",
@@ -195,17 +217,6 @@
     "publishedDate": "2026-12-24T09:42:37Z",
     "url": "https://www.aerotime.aero/articles/elon-musk-spacex-ukraine-starlink-access-constrained",
     "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "4f930f23e1d1",
-    "title": "50 American Airlines Passengers Give Up Seats On Shanghai Flight After Offers Hit $8,000",
-    "summary": "Passengers were promised hotel stays and next-day seats, but faced further delays getting to China.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-24T09:09:36Z",
-    "url": "https://simpleflying.com/american-airlines-50-passengers-seats-shanghai-flight-8000/",
-    "airlineTag": "American Airlines",
     "isBreaking": false
   },
   {
@@ -2185,17 +2196,6 @@
     "category": "industry",
     "publishedDate": "2026-12-17T15:00:00Z",
     "url": "https://www.flyingmag.com/faa-reestablishes-aviation-rulemaking-advisory/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "cda5a522f1d9",
-    "title": "Philippine Airlines returns to India, launching nonstop Delhi and Mumbai flights",
-    "summary": "Philippine Airlines (PAL) has returned to India, launching nonstop flights from Manila to Delhi on December 14, 2026,&#8230; The post Philippine Airlines returns to India, launching nonstop Delhi and Mumbai flights appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-17T14:28:07Z",
-    "url": "https://www.aerotime.aero/articles/philippine-airlines-returns-to-india-launching-nonstop-delhi-and-mumbai-flights",
     "airlineTag": null,
     "isBreaking": false
   }
