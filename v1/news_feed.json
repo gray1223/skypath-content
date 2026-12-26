@@ -1,5 +1,60 @@
 [
   {
+    "id": "6dd47174096f",
+    "title": "The U-2 Dragon Lady Flies Above 70,000 Feet & Pilots Wear Spacesuits To Survive",
+    "summary": "With extreme conditions at high altitude and to ensure safe egress of pilots at altitude, U-2 pilots don special astronaut-type suits.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T12:00:18Z",
+    "url": "https://simpleflying.com/u-2-dragon-lady-flies-above-70000-feet-pilots-wear-spacesuits-survive/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "dc4399f67072",
+    "title": "32-Year-Old United Boeing 757 Declares Flight Control Emergency Minutes Before Landing",
+    "summary": "The jet was on approach to Newark when the crew declared an emergency.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T11:23:55Z",
+    "url": "https://simpleflying.com/united-airlines-boeing-757-emergency-flight-control-landing-newark/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "2f54be1567ef",
+    "title": "\"Pillows And Blankets\": American Airlines Passengers Spend Entire Christmas Day Stuck At LAX",
+    "summary": "The replacement flight departed more than 24 hours after the original scheduled departure.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T10:38:33Z",
+    "url": "https://simpleflying.com/american-airlines-passengers-stuck-lax-christmas-day-tokyo-flight-delay/",
+    "airlineTag": "American Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "e6addc7b72f3",
+    "title": "\"Stowaway\" Who Delayed Delta Flight Turns Out To Be Pilot In The Wrong Cockpit",
+    "summary": "Police were called aboard after an unexpected visitor entered the flight deck.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T09:39:41Z",
+    "url": "https://simpleflying.com/delta-flight-delayed-stowaway-pilot-wrong-cockpit/",
+    "airlineTag": "Delta Air Lines",
+    "isBreaking": false
+  },
+  {
+    "id": "7b30cff70875",
+    "title": "Here's How Many Cars The Boeing 747-8's Massive Cargo Bay Can Hold",
+    "summary": "Is it really possible to fit this many cars inside of a 747-8F cargo hold?",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T06:00:17Z",
+    "url": "https://simpleflying.com/how-many-cars-boeing-747-8-massive-cargo-bay-hold/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "5509e7e5682b",
     "title": "First Boeing 737 MAX Delivered To Brand-New Australian Airline Taking On Qantas & Virgin",
     "summary": "The milestone raises fresh interest in how the new entrant will position its fleet against Qantas and Virgin.",
@@ -2142,61 +2197,6 @@
     "publishedDate": "2026-12-17T20:47:08Z",
     "url": "https://simpleflying.com/united-airlines-wont-fly-from-this-major-hub-to-these-2-countries-in-2027/",
     "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "323fd6476e4a",
-    "title": "FAA Approves BX Turbo-Beaver Conversion",
-    "summary": "Supplemental type certification opens the U.S. market to the 750-horsepower turboprop conversion of the DHC-2 Beaver.",
-    "source": "AvWeb",
-    "category": "industry",
-    "publishedDate": "2026-12-17T20:44:24Z",
-    "url": "https://avweb.com/aviation-news/faa-approves-bx-turbo-beaver-conversion/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "c8da4f61a9e4",
-    "title": "\u2018Aviation Start\u2019 Episode 9 Spotlights the Next Big Time-Building Job",
-    "summary": "Sol Aerial Surveys founder Peter Makredes makes the case for aerial survey flying, a high-demand career path most pilots have never considered.",
-    "source": "Flying Magazine",
-    "category": "industry",
-    "publishedDate": "2026-12-17T20:30:00Z",
-    "url": "https://www.flyingmag.com/aviation-start-episode-9-spotlights-the-next-big-time-building-job/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "cffbcca0478f",
-    "title": "Set goals to help you soar",
-    "summary": "Learning how to fly is a significant accomplishment, but if you want to reap maximum benefits, you can&rsquo;t stop learning and growing after earning your pilot certificate. Setting goals can keep you moving forward.",
-    "source": "AOPA",
-    "category": "training",
-    "publishedDate": "2026-12-17T20:04:50Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/17/set-goals-to-help-you-soar?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "186f3057f614",
-    "title": "Ex-Marine Pilot Extradited Over China Training Charges",
-    "summary": "Former Harrier pilot faces U.S. charges following a four-year extradition battle in Australia.",
-    "source": "AvWeb",
-    "category": "industry",
-    "publishedDate": "2026-12-17T20:02:39Z",
-    "url": "https://avweb.com/aviation-news/ex-marine-pilot-extradited-china-training/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "fe6bb0a06125",
-    "title": "Escape Winter: Allegiant Air Debuts 22 Nonstop Routes Starting February 2027",
-    "summary": "No routes begin in January, but many do in February...",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-17T20:00:18Z",
-    "url": "https://simpleflying.com/escape-winter-allegiant-air-debuts-22-nonstop-routes-starting-february-2027/",
-    "airlineTag": null,
     "isBreaking": false
   }
 ]
