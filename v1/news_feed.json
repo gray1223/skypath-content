@@ -1,5 +1,49 @@
 [
   {
+    "id": "5509e7e5682b",
+    "title": "First Boeing 737 MAX Delivered To Brand-New Australian Airline Taking On Qantas & Virgin",
+    "summary": "The milestone raises fresh interest in how the new entrant will position its fleet against Qantas and Virgin.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T04:23:10Z",
+    "url": "https://simpleflying.com/first-boeing-737-max-vietjet-australia/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "67aa7c66bf64",
+    "title": "American Airlines\u2019 Ousted Commercial Chief To Head United Airlines\u2019 MileagePlus Program",
+    "summary": "United's loyalty revenue reportedly rose 17% year over year, while its CEO aims to double profits by 2030.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T03:50:16Z",
+    "url": "https://simpleflying.com/american-airlines-ousted-commercial-chief-head-united-airlines-mileageplus-program/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "52b98c6a0f84",
+    "title": "Lockheed Martin Built Only 195 F-22 Raptors Before Congress Ended Production",
+    "summary": "The F-22 stands out as one of the best aircraft, only ordered in low numbers due to geopolitics, funding, priorities, and export restrictions.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T02:00:17Z",
+    "url": "https://simpleflying.com/lockheed-martin-built-195-f-22-raptors-before-congress-ended-production/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "20eb7653d26b",
+    "title": "Why The Airbus A350 Has Remarkably Strong Short-Field Landing & Takeoff Performance As A Widebody Airliner",
+    "summary": "Discover how the A350's innovative wing, adaptive flaps and weight-saving technology deliver impressive widebody runway performance.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T01:00:17Z",
+    "url": "https://simpleflying.com/why-airbus-a350-remarkably-strong-short-field-performace-widebody-airliner/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "9fea81e4a3a3",
     "title": "Southwest Airlines CEO Solves Passenger's Chicago Midway Problem Minutes After A Cold Email",
     "summary": "Southwest Airlines CEO Bob Jordan personally intervened after a frustrated passenger emailed him just two days before Christmas.",
@@ -2152,50 +2196,6 @@
     "category": "industry",
     "publishedDate": "2026-12-17T20:00:18Z",
     "url": "https://simpleflying.com/escape-winter-allegiant-air-debuts-22-nonstop-routes-starting-february-2027/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "3a0dae6985c8",
-    "title": "US Congress passes landmark safety bill requiring ADS-B In by end of 2031",
-    "summary": "The US Congress has passed aviation safety legislation that would require aircraft operating in airspace in which ADS-B&#8230; The post US Congress passes landmark safety bill requiring ADS-B In by end of 2031 appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-17T19:50:38Z",
-    "url": "https://www.aerotime.aero/articles/us-congress-passes-rotor-act-ads-b-in-mandate",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "e5319e04ded0",
-    "title": "Cessna Citation Ascend Business Jet Secures EASA Validation",
-    "summary": "Approval of FAA type certification clears way for first deliveries to international customers.",
-    "source": "Flying Magazine",
-    "category": "industry",
-    "publishedDate": "2026-12-17T19:30:00Z",
-    "url": "https://www.flyingmag.com/cessna-citation-ascend-business-jet-easa-cert/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "d91e3d34711b",
-    "title": "How Hartsfield\u2013Jackson Atlanta International Airport Has Held The Title Of World's Busiest For Over 25 Years",
-    "summary": "Atlanta has dominated the world's busiest airport rankings for decades. Delta's grip, rising rivals and Chicago's challenge could change the picture.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-17T19:00:19Z",
-    "url": "https://simpleflying.com/hartsfield-jackson-atlanta-international-airport-held-title-worlds-busiest-25-years/",
-    "airlineTag": "Delta Air Lines",
-    "isBreaking": false
-  },
-  {
-    "id": "4a73c1434258",
-    "title": "This 1973 Piper Piper PA-31-350 Chieftain Is a Long Range, Extra-Large \u2018AircraftForSale\u2019 Top Pick",
-    "summary": "WIth seating for up to 10, pilots have lots of flexibility when loading people and cargo.",
-    "source": "Flying Magazine",
-    "category": "industry",
-    "publishedDate": "2026-12-17T18:30:00Z",
-    "url": "https://www.flyingmag.com/this-1973-piper-piper-pa-31-350-chieftain-is-a-long-range-extra-large-aircraftforsale-top-pick/",
     "airlineTag": null,
     "isBreaking": false
   }
