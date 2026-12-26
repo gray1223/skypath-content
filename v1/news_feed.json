@@ -1,5 +1,93 @@
 [
   {
+    "id": "a8e644a11567",
+    "title": "How Much Boeing Has Lost Building The 2 VC-25B Air Force One Jets",
+    "summary": "Boeing has lost over $3 billion on its $3.9 billion Air Force One contract. Why are the two VC-25B presidential jets years late and still unfinished?",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T21:00:17Z",
+    "url": "https://simpleflying.com/how-much-boeing-lost-building-2-vc-25b-air-force-one-jets/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "1fa57d1593b8",
+    "title": "United Airlines Passengers Stuck For 8 Hours After Extra Fuel Made Boeing 777 Too Heavy To Taxi",
+    "summary": "The return leg was also affected, with its scheduled Hong Kong departure pushed from late evening to the next morning.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T18:53:26Z",
+    "url": "https://simpleflying.com/united-airlines-passengers-stuck-8-hours-extra-fuel-boeing-777-too-heavy-taxi/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "d86f3faf7e5b",
+    "title": "United Express Bombardier CRJ200 Squawks Emergency & Diverts After 22,000-Foot Plunge",
+    "summary": "The CRJ-200 held near 7,700 feet for several minutes, with a mechanical inspection planned to help clarify the cause.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T18:18:35Z",
+    "url": "https://simpleflying.com/united-express-bombardier-crj200-squawks-emergency-diverts-22000-foot-plunge/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "8e956037b1e6",
+    "title": "Why Boeing Hasn't Built A 787 Freighter While Airbus Develops The A350F",
+    "summary": "A business case doesn't yer exist for a 787 freighter, while the A350F plays in an entirely different market against Boeing's own 777-8F.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T18:00:17Z",
+    "url": "https://simpleflying.com/why-boeing-hasnt-built-787-freighter-airbus-develops-a350f/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "e10c917d7069",
+    "title": "Air Force One Can Refuel In Midair But The VC-25B Will Not",
+    "summary": "Why the next-gen AF1 is cutting a core capability to save cash.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T17:01:18Z",
+    "url": "https://simpleflying.com/air-force-one-refuel-midair-vc-25b-will-not/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "4f930f23e1d1",
+    "title": "50 American Airlines Passengers Give Up Seats On Shanghai Flight After Offers Hit $8,000",
+    "summary": "Passengers were promised hotel stays and next-day seats, but faced further delays getting to China.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T17:01:18Z",
+    "url": "https://simpleflying.com/american-airlines-50-passengers-seats-shanghai-flight-8000/",
+    "airlineTag": "American Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "6e176f77a371",
+    "title": "Allegiant Air Adds Only 1 \"New\" City For 2027: Here's The Catch For Flyers",
+    "summary": "The routes in question will run seasonally in the summer.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T17:01:18Z",
+    "url": "https://simpleflying.com/allegiant-air-new-city-2027/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "bfaae15c6864",
+    "title": "The 7 Largest Canadian Air Bases By Land Area",
+    "summary": "Air power of the Great North.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T16:31:19Z",
+    "url": "https://simpleflying.com/largest-canadian-air-bases-by-land-area/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "6dd47174096f",
     "title": "The U-2 Dragon Lady Flies Above 70,000 Feet & Pilots Wear Spacesuits To Survive",
     "summary": "With extreme conditions at high altitude and to ensure safe egress of pilots at altitude, U-2 pilots don special astronaut-type suits.",
@@ -206,17 +294,6 @@
     "publishedDate": "2026-12-25T13:05:00Z",
     "url": "https://avweb.com/aviation-news/united-first-officer-incapacitated/",
     "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "4f930f23e1d1",
-    "title": "50 American Airlines Passengers Give Up Seats On Shanghai Flight After Offers Hit $8,000",
-    "summary": "Passengers were promised hotel stays and next-day seats, but faced further delays getting to China.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-25T09:00:17Z",
-    "url": "https://simpleflying.com/american-airlines-50-passengers-seats-shanghai-flight-8000/",
-    "airlineTag": "American Airlines",
     "isBreaking": false
   },
   {
@@ -2120,83 +2197,6 @@
     "publishedDate": "2026-12-17T23:05:34Z",
     "url": "https://simpleflying.com/breeze-airways-starts-4-new-international-routes-in-3-weeks/",
     "airlineTag": "Breeze Airways",
-    "isBreaking": false
-  },
-  {
-    "id": "c18291e151d1",
-    "title": "United Express Bombardier CRJ550 Emergency Lands In Newark Due To Ice Build-Up At 16,000 Feet",
-    "summary": "The Washington-bound regional jet returned to Newark after its pilots reported heavy icing and a wing anti-icing system malfunction.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-17T22:48:18Z",
-    "url": "https://simpleflying.com/united-bombardier-crj550-emergency-lands-newark-ice-build-up-16000-feet/",
-    "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "70b406aeeced",
-    "title": "AOPA Air Safety Institute Releases Accident Case Study: Mayday Over Miami",
-    "summary": "FREDERICK, Md.\u2014The Aircraft Owners and Pilots Association Air Safety Institute (ASI) has released Mayday Over Miami, the latest installment in its popular Accident Case Study video series.",
-    "source": "AOPA",
-    "category": "training",
-    "publishedDate": "2026-12-17T22:10:00Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/17/pr-aopa-air-safety-institute-releases-accident-case-study-mayday-over-miami?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "78803414f6af",
-    "title": "Here's How Much Southwest Airlines Pays Its Flight Attendants Per Trip Right Outside Of Training",
-    "summary": "New hires begin on reserve, where monthly guarantees, per diem and extra trip pickups can all affect their earnings.",
-    "source": "Simple Flying",
-    "category": "hiring",
-    "publishedDate": "2026-12-17T22:00:18Z",
-    "url": "https://simpleflying.com/how-much-southwest-airlines-pays-flight-attendants-trip-outside-training/",
-    "airlineTag": "Southwest Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "fac0486ffeae",
-    "title": "United Airlines Sets Date For Transcon Airbus A321neo Coastliner Debut, Puts Tickets On Sale",
-    "summary": "United will debut its dedicated transcontinental Airbus A321neo Coastliner in January, intensifying competition for premium domestic travelers.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-17T21:55:40Z",
-    "url": "https://simpleflying.com/united-airlines-sets-date-for-transcon-airbus-a321neo-coastliner-debut-puts-tickets-on-sale/",
-    "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "adb6f228cd08",
-    "title": "Boeing's Long-Range Underdog Is A \"Performance Beast,\" But A 3,100-Gallon-Hourly Gas Guzzler For Airlines",
-    "summary": "Why Delta Air Lines dropped its American-made widebodies to save cash.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-17T21:00:18Z",
-    "url": "https://simpleflying.com/boeing-long-range-underdog-performance-bease-3100-gallon-hourly-gas-guzzler-airlines/",
-    "airlineTag": "Delta Air Lines",
-    "isBreaking": false
-  },
-  {
-    "id": "8e35b159fc6d",
-    "title": "Vietnam buys C-130Js and S-92s in record US defense purchase",
-    "summary": "Vietnam has purchased three Lockheed Martin C-130J Super Hercules military transport aircraft and three Sikorsky S-92 helicopters in&#8230; The post Vietnam buys C-130Js and S-92s in record US defense purchase appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-17T20:56:07Z",
-    "url": "https://www.aerotime.aero/articles/vietnam-c-130j-s-92-us-defense-purchase",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "318a67a1f6ee",
-    "title": "United Airlines Won't Fly From This Major Hub To These 2 Countries In 2027",
-    "summary": "Dulles remains a major United gateway, with service spanning the Americas, Europe and several other regions.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-17T20:47:08Z",
-    "url": "https://simpleflying.com/united-airlines-wont-fly-from-this-major-hub-to-these-2-countries-in-2027/",
-    "airlineTag": "United Airlines",
     "isBreaking": false
   }
 ]
