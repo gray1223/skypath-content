@@ -1,5 +1,115 @@
 [
   {
+    "id": "7db4cd2484ad",
+    "title": "San Diego Will Have Flight Caps Because It Now Has 1.8 Million Seats A Year Compared To 2019 & No New Runway",
+    "summary": "After Southwest and Alaska announced flight expansions, the airport is working to increase efficiency, and the FAA is weighing in to cool it down.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-27T21:00:18Z",
+    "url": "https://simpleflying.com/san-diego-flight-caps-1-8-million-seats-year-compared-2019-no-new-runway/",
+    "airlineTag": "Southwest Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "ce72014bf7ae",
+    "title": "Air Canada's 1st Boeing 787-10 Flight Is Only 8 Weeks Away: See All 5 Routes",
+    "summary": "The carrier will be one of just four worldwide operating all three Dreamliner variants.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-27T20:00:18Z",
+    "url": "https://simpleflying.com/air-canadas-1st-boeing-787-10-flight-only-8-weeks-away/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "a0ab70c1bc83",
+    "title": "Delta Air Lines Boeing 737-900ER Forced To Return To Los Angeles After Smoke Fills Cockpit",
+    "summary": "Delta Flight 768 declared an emergency after detecting a smoky odor, returning safely to LAX as 147 passengers awaited a replacement aircraft.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-27T19:55:09Z",
+    "url": "https://simpleflying.com/delta-air-lines-boeing-737-900er-forced-return-los-angeles-smoke-fills-cockpit/",
+    "airlineTag": "Delta Air Lines",
+    "isBreaking": false
+  },
+  {
+    "id": "db3e7fd12e65",
+    "title": "American Airlines Schedules Daily Boeing 777-300ER Flights From Phoenix, Resumes Vancouver",
+    "summary": "The upgauge results in a capacity boost of more than 1,800 monthly seats.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-27T18:36:49Z",
+    "url": "https://simpleflying.com/american-airlines-daily-boeing-777-300er-flights-phoenix-vancouver/",
+    "airlineTag": "American Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "e3265cf543ef",
+    "title": "United Airlines' Low-Premium, 364-Seat Boeing 777s: All 15 Nonstop Routes For 2027",
+    "summary": "The type is exclusively deployed on domestic services.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-27T18:00:18Z",
+    "url": "https://simpleflying.com/united-airlines-low-premium-364-seat-boeing-777s/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "c8933734bb4b",
+    "title": "The Boeing 777-300ER\u2019s Unique Cabin Design That Has Allowed Airlines To Generate More Revenue",
+    "summary": "On long flights, pilots and flight attendants need to take breaks, and the 777-300ER features a cunning space for them to do so.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-27T17:34:18Z",
+    "url": "https://simpleflying.com/boeing777-300ers-cabin-design-more-revenue/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "062a81815ad7",
+    "title": "Delta & United Airlines' Most Premium Regional Jets Actually Share The Same 50-Seat Layout",
+    "summary": "A closer look at why the CRJ550 is now operating for two carriers, and the circumstances that created it.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-27T17:00:18Z",
+    "url": "https://simpleflying.com/delta-united-airlines-most-premium-regional-jets-share-same-50-seat-layout/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "30e8e621397b",
+    "title": "5 Of The World's Oldest Airlines Still Flying Under Their Original Names",
+    "summary": "Which airlines still hold on to their original names after so many years of operation?",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-27T15:00:17Z",
+    "url": "https://simpleflying.com/5-worlds-oldest-airlines-still-flying-original-names/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "fd05accd9a59",
+    "title": "British Airways Halts 7-Hour Heathrow Route, Severing Its Only Link To This Country",
+    "summary": "The route was scheduled to resume in March 2027, but the airline has now delayed its return until October.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-27T14:00:17Z",
+    "url": "https://simpleflying.com/british-airways-halts-7-hour-heathrow-route-severing-only-link-to-this-country/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "6f25df8ef1bc",
+    "title": "Boeing Secures 2nd US 777X Order As UPS Commits To 12 777-8s",
+    "summary": "Boeing has secured its second US customer for the 777X, with UPS Airlines announcing an order for 20 widebody freighters in mid December. The agreement includes 12 777-8Fs, as well as 8 current-generation 777Fs, and options for eight additional 777-8Fs.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-27T13:27:18Z",
+    "url": "https://simpleflying.com/video/boeing-secures-2nd-us-777x-order-as-ups-commits-to-12-777-8s/",
+    "airlineTag": "UPS Airlines",
+    "isBreaking": false
+  },
+  {
     "id": "c221ad01ea09",
     "title": "Delta Passengers Delayed 14 Hours On Christmas Day After Door Repair Sets Off Emergency Slide",
     "summary": "The mishap left passengers stranded after the aircraft's slide inflated into a jet bridge.",
@@ -2087,116 +2197,6 @@
     "publishedDate": "2026-12-18T16:11:32Z",
     "url": "https://www.aerotime.aero/articles/faa-laguardia-air-traffic-controllers-suspended",
     "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "0d4fe440d737",
-    "title": "This 1979 Cessna Turbo 182RG Skylane Is an Efficient, Versatile \u2018AircraftForSale\u2019 Top Pick",
-    "summary": "Retractable gear and turbocharged engine give pilots efficiency boost from reduced drag and improved performance at higher altitudes.",
-    "source": "Flying Magazine",
-    "category": "industry",
-    "publishedDate": "2026-12-18T16:00:00Z",
-    "url": "https://www.flyingmag.com/this-1979-cessna-turbo-182rg-skylane-is-an-efficient-versatile-aircraftforsale-top-pick/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "8ea762088cd2",
-    "title": "NTSB Details FedEx Miami Runway Overrun",
-    "summary": "The MD-11 landed on a recently resurfaced runway that lacked pavement grooves, a condition not noted in a NOTAM at the time.",
-    "source": "AvWeb",
-    "category": "regulatory",
-    "publishedDate": "2026-12-18T15:30:28Z",
-    "url": "https://avweb.com/aviation-news/ntsb-details-fedex-miami-runway-overrun/",
-    "airlineTag": "FedEx Express",
-    "isBreaking": false
-  },
-  {
-    "id": "be75b2a00899",
-    "title": "Missing N.H. Plane Found in Canada, Pilot Claims to Be in Russia",
-    "summary": "Quebec police located the Piper PA-28 Thursday following a multiday search that began in northern New Hampshire.",
-    "source": "AvWeb",
-    "category": "industry",
-    "publishedDate": "2026-12-18T15:21:38Z",
-    "url": "https://avweb.com/aviation-news/missing-plane-found-canada-pilot-russia/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "aa049e6484d9",
-    "title": "Xiamen Airlines flies Mazu, the Chinese goddess of the sea, to Bangkok via MF853",
-    "summary": "Xiamen Airlines carried an unusual passenger to Thailand on December 18, 2026: a statue of Mazu, the Chinese&#8230; The post Xiamen Airlines flies Mazu, the Chinese goddess of the sea, to Bangkok via MF853 appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-18T14:11:01Z",
-    "url": "https://www.aerotime.aero/articles/xiamen-airlines-flies-mazu-the-chinese-goddess-of-the-sea-to-bangkok-via-mf853",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "b81d87ec5d6a",
-    "title": "Brazil orders 16 more Saab Gripen E fighters, expanding planned fleet to 52",
-    "summary": "Brazil has ordered 16 additional Saab Gripen E fighters, bringing the Brazilian Air Force\u2019s planned fleet from 36&#8230; The post Brazil orders 16 more Saab Gripen E fighters, expanding planned fleet to 52 appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-18T14:02:47Z",
-    "url": "https://www.aerotime.aero/articles/brazil-orders-16-more-saab-gripen-e-fighters",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "e8e2c74c5515",
-    "title": "Horizon Aircraft stresses X7\u2019s military potential as defense firms flag interest",
-    "summary": "Horizon Aircraft CEO Brandon Robinson has provided an end-of-year update on the company&#8217;s development progress, highlighting growing interest&#8230; The post Horizon Aircraft stresses X7\u2019s military potential as defense firms flag interest appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-18T13:14:41Z",
-    "url": "https://www.aerotime.aero/articles/horizon-aircraft-x7-cavorite-aircraft-defense-canada",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "7a90192d4cee",
-    "title": "No Flight Crew, No Problem?",
-    "summary": "Pilots and aviation experts divided on how increasing automation and autonomy could affect safety.",
-    "source": "Flying Magazine",
-    "category": "industry",
-    "publishedDate": "2026-12-18T13:00:00Z",
-    "url": "https://www.flyingmag.com/no-flight-crew-no-problem/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "bffa4cb66d11",
-    "title": "United to debut coast-to-coast Coastliner A321 with lie-flat seats and snack bar",
-    "summary": "United Airlines is set to begin flying its new \u2018Coastliner\u2019 Airbus A321 on January 7, 2027, introducing an&#8230; The post United to debut coast-to-coast Coastliner A321 with lie-flat seats and snack bar appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-18T12:54:01Z",
-    "url": "https://www.aerotime.aero/articles/united-to-debut-coast-to-coast-coastliner-a321-with-lie-flat-seats-and-snack-bar",
-    "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "d7548c2762f6",
-    "title": "LATAM receives 400th aircraft, becomes one of world\u2019s 15 largest airlines",
-    "summary": "LATAM Airlines welcomed its 400th aircraft on December 17, 2026. The South American airline reached this symbolic milestone,&#8230; The post LATAM receives 400th aircraft, becomes one of world\u2019s 15 largest airlines appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-18T11:33:46Z",
-    "url": "https://www.aerotime.aero/articles/latam-receives-400th-aircraft-becomes-one-of-worlds-15-largest-airlines",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "65161f4d313f",
-    "title": "Australia extradites ex-US Marine pilot accused of training Chinese pilots",
-    "summary": "Former US Marine Corps pilot Daniel Edmund Duggan was extradited from Australia to the United States on December&#8230; The post Australia extradites ex-US Marine pilot accused of training Chinese pilots appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-18T11:13:53Z",
-    "url": "https://www.aerotime.aero/articles/ex-marine-pilot-duggan-extradited-australia-chinese-pilots",
-    "airlineTag": "United Airlines",
     "isBreaking": false
   }
 ]
