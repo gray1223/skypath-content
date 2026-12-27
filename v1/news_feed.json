@@ -1,5 +1,71 @@
 [
   {
+    "id": "90a4957bd0a2",
+    "title": "The Aircraft Set To Replace The Iconic Boeing 767",
+    "summary": "The Boeing 767 has had a long career of 43 years, but someday soon it will be retired. Will the Airbus A330 make a good replacement for airlines?",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-27T02:31:17Z",
+    "url": "https://simpleflying.com/the-aircraft-set-to-replace-the-iconic-boeing-767/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "1cf84fb89ea5",
+    "title": "Nearly Half Of F-22 Maintenance Time Goes On Stealth Coatings & Langley Is Adding A Low-Observable Repair Facility",
+    "summary": "Time has somewhat caught up to the US Air Force\u2019s maiden stealth fighter.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-27T02:00:17Z",
+    "url": "https://simpleflying.com/nearly-half-f-22-maintenance-time-stealth-coatings-langley-adding-low-observable-repair-facility/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "16751d59887c",
+    "title": "Could Hackers Really Take Control Of A Commercial Flight? What The Cockpit Systems Actually Connect To",
+    "summary": "Jets split flight controls from cabin networks, and no one has publicly taken over an airliner, but GPS spoofing is now a growing real-world risk.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-27T01:00:17Z",
+    "url": "https://simpleflying.com/could-hackers-take-control-commercial-flight/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "a4688be858f9",
+    "title": "How Much Southwest Airlines' New 34-36-Inch Assigned Seats Cost On A Typical Flight",
+    "summary": "Its new Extra Legroom seats can cost $100 extra per segment, or they can be complimentary depending on status, fare, and flight.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T23:00:17Z",
+    "url": "https://simpleflying.com/how-much-southwest-airlines-new-34-36-inch-assigned-seats-costs-typical-flight/",
+    "airlineTag": "Southwest Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "50c7bb51eb04",
+    "title": "Goodbye Boeing 747 & 767: Paris Charles de Gaulle To Ban Its Noisiest Jets Completely In 6 Years",
+    "summary": "Some older 747s and 767s could be shut out by 2033, with cargo airlines likely to feel the biggest impact.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T22:53:08Z",
+    "url": "https://simpleflying.com/paris-charles-de-gaulle-ban-noisiest-jets-completely-6-years/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "0c0c3fc27248",
+    "title": "Delta Air Lines\u2019 Sole Detroit Hub Caterer Facing FDA Warning Over Recurring Listeria Since 2024",
+    "summary": "The airline began a 10-year contract with the inflight meal company in 2021.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-26T21:38:12Z",
+    "url": "https://simpleflying.com/delta-air-lines-sole-detroit-hub-caterer-facing-fda-warning-recurring-listeria-2024/",
+    "airlineTag": "Delta Air Lines",
+    "isBreaking": false
+  },
+  {
     "id": "a8e644a11567",
     "title": "How Much Boeing Has Lost Building The 2 VC-25B Air Force One Jets",
     "summary": "Boeing has lost over $3 billion on its $3.9 billion Air Force One contract. Why are the two VC-25B presidential jets years late and still unfinished?",
@@ -2131,72 +2197,6 @@
     "publishedDate": "2026-12-18T07:42:27Z",
     "url": "https://www.aerotime.aero/articles/new-sunexpress-ceo-marcus-schnabel-on-fuel-costs-max-10s-and-new-partnerships",
     "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "8c5871728fad",
-    "title": "Air Force One's Special Engines: The Technology Keeping The President Safe At 40,000 Feet",
-    "summary": "From CF6 reliability to GEnx innovation.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-18T02:45:17Z",
-    "url": "https://simpleflying.com/af1-special-engines-technology-keeping-president-safe-40000-feet/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "5bab541caef6",
-    "title": "JetBlue Starts Largest-Ever Fort Lauderdale Holiday Schedule, Over 150 Peak Daily Departures",
-    "summary": "New and resumed routes widen choices, with international service set to reach 20 destinations by February.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-18T02:01:59Z",
-    "url": "https://simpleflying.com/jetblue-starts-largest-ever-fort-lauderdale-holiday-schedule-over-150-peak-daily-departures/",
-    "airlineTag": "JetBlue Airways",
-    "isBreaking": false
-  },
-  {
-    "id": "4bb3d2be2e0d",
-    "title": "The Supplier Collapse, Wiring Problems & Clearance Bottleneck Behind Boeing's 2 Late Air Force Ones",
-    "summary": "Boeing's fixed-price deal left it covering over $3 billion in overruns, and the first jet now hinges on certification work that is barely approved.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-18T01:00:17Z",
-    "url": "https://simpleflying.com/supplier-collapse-wiring-problems-clearance-bottlenects-boeing-2-late-air-force-ones/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "717de5803a14",
-    "title": "Why Atlas Air Is Leaving The White Plains Headquarters It Moved Into In 2024 For Spirit's Old Campus",
-    "summary": "The cargo carrier confirmed in December 2026 that it would be moving to the home of the former ultra-low-cost carrier.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-18T00:00:17Z",
-    "url": "https://simpleflying.com/why-atlas-air-leaving-white-plains-headquarters-2024-for-spirits-old-campus/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "5d3f07e1e635",
-    "title": "NTSB: FedEx MD-11 Overran Ungrooved Miami Runway With No NOTAM In Place",
-    "summary": "The runway had reopened less than a month earlier, and the NTSB says it was still within the asphalt cure window.",
-    "source": "Simple Flying",
-    "category": "regulatory",
-    "publishedDate": "2026-12-17T23:58:25Z",
-    "url": "https://simpleflying.com/ntsb-fedex-md-11-miami-overrun-ungrooved-runway-no-notam/",
-    "airlineTag": "FedEx Express",
-    "isBreaking": false
-  },
-  {
-    "id": "9353af7c50d8",
-    "title": "Breeze Airways Starts 4 New International Routes In 3 Weeks [Full List]",
-    "summary": "The A220-300 routes run two or three times weekly, offering new leisure options from three mid-sized US cities.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-17T23:05:34Z",
-    "url": "https://simpleflying.com/breeze-airways-starts-4-new-international-routes-in-3-weeks/",
-    "airlineTag": "Breeze Airways",
     "isBreaking": false
   }
 ]
