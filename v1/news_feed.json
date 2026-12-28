@@ -1,5 +1,49 @@
 [
   {
+    "id": "63382f5ba9cc",
+    "title": "2 American Airlines Passengers Give Up Seats On Christmas, But New Flight Leaves Without Them",
+    "summary": "American's promised rebooking fell apart at the gate, leaving two Christmas travelers to arrange a costly road trip.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-28T02:34:24Z",
+    "url": "https://simpleflying.com/two-american-airlines-passengers-give-up-seats-christmas-left-behind/",
+    "airlineTag": "American Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "ae16b80d39e8",
+    "title": "The Striking Cabin Differences Between American, Delta & United Airlines' Boeing 737-800s",
+    "summary": "All three legacy carriers fly with 16 first class seats, but seat counts, legroom, screens, and connectivity differ widely behind row four.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-28T01:01:17Z",
+    "url": "https://simpleflying.com/striking-cabin-differences-american-delta-united-boeing-737-800s/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "c56504276fa0",
+    "title": "700 Feet: Delta Air Lines Airbus A220 Nearly Collides With Citation Jet At Cruising Altitude",
+    "summary": "The crew received a TCAS warning at 38,000 feet over Kansas.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-27T23:35:51Z",
+    "url": "https://simpleflying.com/delta-air-lines-airbus-a220-nearly-collides-citation-jet-cruising-altitude/",
+    "airlineTag": "Delta Air Lines",
+    "isBreaking": false
+  },
+  {
+    "id": "b18a7272fcd6",
+    "title": "Why British Airways Boeing 787 Pilots Deliberately Offset Their Track By 2 Miles Over The Atlantic",
+    "summary": "Such safety procedures are an everyday aspect of long-haul flying.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-27T22:30:17Z",
+    "url": "https://simpleflying.com/why-british-airways-boeing-787-pilots-offset-track-2-miles-over-atlantic/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "7db4cd2484ad",
     "title": "San Diego Will Have Flight Caps Because It Now Has 1.8 Million Seats A Year Compared To 2019 & No New Runway",
     "summary": "After Southwest and Alaska announced flight expansions, the airport is working to increase efficiency, and the FAA is weighing in to cool it down.",
@@ -2152,50 +2196,6 @@
     "category": "industry",
     "publishedDate": "2026-12-18T19:05:20Z",
     "url": "https://simpleflying.com/flying-christmas-day-american-runs-32-fewer-flights-cuts-53-routes/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "187c4dbadf6b",
-    "title": "All Gone: American Airlines Won't Fly These 9 International Routes in 2027",
-    "summary": "Aircraft are shifting to higher-yield routes, as seasonal demand and rival capacity factor into several network decisions.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-18T18:54:23Z",
-    "url": "https://simpleflying.com/american-airlines-wont-fly-these-9-international-routes-2027/",
-    "airlineTag": "American Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "eb1f05e72eeb",
-    "title": "Frontier Airlines Airbus A320neo Files Low Pass To Let ATC Inspect Gear After System Failure",
-    "summary": "Controllers reported the landing gear appeared normal from below, and the aircraft later reached its gate safely.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-18T18:14:15Z",
-    "url": "https://simpleflying.com/frontier-airlines-airbus-a320neo-flies-low-pass-let-atc-inspect-gear-system-failure/",
-    "airlineTag": "Frontier Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "e17b0c31030d",
-    "title": "Episode 314: Southwest Airlines 1st Boeing 737 MAX 7, Austrian Airlines' Plans To Serve Australia In 2027 & More",
-    "summary": "Join Tom & Jake for the latest aviation hot topics.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-18T18:08:12Z",
-    "url": "https://simpleflying.com/podcast-314/",
-    "airlineTag": "Southwest Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "a5e1187a0df1",
-    "title": "FAA\u2019s bid to fire LaGuardia controllers ends in 30-day suspensions instead",
-    "summary": "Two air traffic controllers who left work early on the night of a fatal runway collision at New&#8230; The post FAA\u2019s bid to fire LaGuardia controllers ends in 30-day suspensions instead appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-18T16:11:32Z",
-    "url": "https://www.aerotime.aero/articles/faa-laguardia-air-traffic-controllers-suspended",
     "airlineTag": null,
     "isBreaking": false
   }
