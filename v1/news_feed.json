@@ -1,5 +1,126 @@
 [
   {
+    "id": "591cfde1b522",
+    "title": "FAA Investigates Midair Conflict Between Citation and Delta A220",
+    "summary": "The airline's flight crew responded to a collision avoidance advisory after the business jet descended without authorization, according to the FAA.",
+    "source": "AvWeb",
+    "category": "industry",
+    "publishedDate": "2026-12-28T15:25:00Z",
+    "url": "https://avweb.com/aviation-news/faa-midair-conflict-citation-delta-airbus/",
+    "airlineTag": "Delta Air Lines",
+    "isBreaking": false
+  },
+  {
+    "id": "34448a9e87f6",
+    "title": "Do Flight Attendants Treat Standby Flyers Different From Paying Passengers?",
+    "summary": "It makes no difference to the flight attendants, in general but there are rules",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-28T15:00:18Z",
+    "url": "https://simpleflying.com/flight-attendants-treat-standby-fliers-different-paying-passengers/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "9285fbd2daea",
+    "title": "FAA Reroutes South Florida Flights for \u2018Special Operations\u2019",
+    "summary": "International arrivals and some domestic general aviation flights are among those affected by the routing requirements.",
+    "source": "AvWeb",
+    "category": "industry",
+    "publishedDate": "2026-12-28T14:54:00Z",
+    "url": "https://avweb.com/aviation-news/faa-south-florida-special-operations/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "78c9091115ba",
+    "title": "JetBlue's 1st 'BlueFirst' A320 Takes Flight Today With 39 First-Class Routes Expected By April",
+    "summary": "JetBlue has officially launched BlueFirst, its long-awaited domestic first-class product, with the inaugural revenue flight connecting Boston Logan and Fort Lauderdale-Hollywood in early December. The airline is planning to introduce its new premium cabin on 39 routes by April...",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-28T13:29:18Z",
+    "url": "https://simpleflying.com/video/jetblue-s-1st-bluefirst-a320-takes-flight-today-with-39-first-class-routes-expected-by-april/",
+    "airlineTag": "JetBlue Airways",
+    "isBreaking": false
+  },
+  {
+    "id": "e07094cd5e85",
+    "title": "What Would Happen To $242 Billion In Airline Ticket Sales If IATA's Settlement System Was Hacked?",
+    "summary": "Cyberattacks are on the rise, so should ticket sales be more protected?",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-28T12:00:18Z",
+    "url": "https://simpleflying.com/what-would-happen-airline-ticket-sales-iata-hacked/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "923f245d5e12",
+    "title": "Inside US Airlines\u2019 Long-Haul Expansion in 2026",
+    "summary": "In this video, we'll take a look at the new long-haul routes US airlines introduced in 2026, explore how aircraft technology is influencing their network strategies, and examine why some of these destinations could become increasingly important in the years ahead.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-28T12:00:18Z",
+    "url": "https://simpleflying.com/video/inside-us-airlines-long-haul-expansion-in-2026/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "b8c8724c925a",
+    "title": "How Much Do F-35 Pilots Earn Compared To F-22 Pilots In 2026?",
+    "summary": "A closer look at why 5th-generation fighter jet pilots earn the same base pay as every other officer of the same rank and years of service.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-28T11:38:29Z",
+    "url": "https://simpleflying.com/how-much-f-35-pilots-earn-compared-f-22-pilots/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "27da1c7a452b",
+    "title": "US F-35 fighter jets strike naval shipyard in Cuba, FAA restricts flights",
+    "summary": "US F-35 fighter jets struck a naval shipyard in the Port of Havana during the early hours of&#8230; The post US F-35 fighter jets strike naval shipyard in Cuba, FAA restricts flights appeared first on AeroTime.",
+    "source": "AeroTime",
+    "category": "industry",
+    "publishedDate": "2026-12-28T11:23:28Z",
+    "url": "https://www.aerotime.aero/articles/usaf-f35-fighter-jets-strike-cuba-havana-shipyard",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "8d289f2c68df",
+    "title": "American Airlines Accused Of Pulling Boy In Wheelchair Off Flight Over Missing Battery Key",
+    "summary": "One traveler reports troubling treatment of a wheelchair user flying out of Miami.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-28T11:10:40Z",
+    "url": "https://simpleflying.com/american-airlines-boy-wheelchair-pulled-off-flight-missing-battery-key/",
+    "airlineTag": "American Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "e5a806571193",
+    "title": "FAA Shuts Cuban Airspace To All US Airlines For 12 Hours After F-35s Strike Havana Shipyard",
+    "summary": "Four flights were near Cuba when the notice took effect, with one United trip taking about 30 minutes longer.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-28T09:52:32Z",
+    "url": "https://simpleflying.com/faa-shuts-cuban-airspace-us-airlines-f-35-strike-havana/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "b5b6b2d3ac6c",
+    "title": "The KC-135 Stratotanker Has Refueled Air Force Jets For 69 Years",
+    "summary": "The KC-135 tankers have been the USAF's oldest jets for more than 13 years and are set to remain in service at least into the 2040s.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-28T06:00:17Z",
+    "url": "https://simpleflying.com/kc-135-stratotanker-refueled-air-force-jets-69-years/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "63382f5ba9cc",
     "title": "2 American Airlines Passengers Give Up Seats On Christmas, But New Flight Leaves Without Them",
     "summary": "American's promised rebooking fell apart at the gate, leaving two Christmas travelers to arrange a costly road trip.",
@@ -1106,7 +1227,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-23T00:01:38Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/22/what-the-rotor-act-means-for-ga?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/22/what-the-rotor-act-means-for-ga?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1139,7 +1260,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-22T23:01:00Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/22/training-and-safety-tip-use-caution-after-maintenance?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/22/training-and-safety-tip-use-caution-after-maintenance?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1458,7 +1579,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-22T01:48:45Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/21/florida-pilots-lead-effort-to-reopen-everglades-airport?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/21/florida-pilots-lead-effort-to-reopen-everglades-airport?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1480,7 +1601,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-21T22:01:59Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/21/pilots-criticize-50-landing-fee-proposal-in-austin?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/21/pilots-criticize-50-landing-fee-proposal-in-austin?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -2076,127 +2197,6 @@
     "publishedDate": "2026-12-19T10:15:17Z",
     "url": "https://simpleflying.com/delta-one-basic-is-same-seat-fewer-perks/",
     "airlineTag": "Delta Air Lines",
-    "isBreaking": false
-  },
-  {
-    "id": "aa557c3b5b4f",
-    "title": "Emirates Now Expects Zero Boeing 777X Deliveries In 2027 After GE's Engine Fix Fails",
-    "summary": "The Dubai carrier has been forced to rethink its long-awaited fleet expansion.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-19T05:17:55Z",
-    "url": "https://simpleflying.com/emirates-zero-boeing-777x-deliveries-2027-ge-engine-fix-fails/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "1090c9240fd3",
-    "title": "8 Business Jets Ranked By Months Late, From Falcon 10X's 48-Month Slip To An On-Time Global 8000",
-    "summary": "It isn't just commercial aviation that sees jets being delayed. Private jet developments have also been taking longer than planned.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-19T00:00:17Z",
-    "url": "https://simpleflying.com/8-business-jets-ranked-months-late-falcon-10x-slip-on-time-global-8000/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "76cfb8647d46",
-    "title": "The Airline Boeing's Narrowbody Quadjet Entered Service With In The US Nearly 70 Years Ago",
-    "summary": "Boeing's legendary jetliner shaped flying forever.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-18T23:00:17Z",
-    "url": "https://simpleflying.com/airline-boeing-narrobody-quadjet-entered-service-with-us-nearly-70-years-ago/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "5946f3aad46b",
-    "title": "Duffy Tightens FAA Network Oversight",
-    "summary": "Transportation secretary says improved monitoring tools are being deployed following November\u2019s nationwide ground stop.",
-    "source": "AvWeb",
-    "category": "industry",
-    "publishedDate": "2026-12-18T21:41:27Z",
-    "url": "https://avweb.com/aviation-news/duffy-tightens-faa-network-oversight/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "5be7664cfbbb",
-    "title": "How Southwest Airlines Is Planning To Beat Out United's 54,000-Square-Foot Lounge Capacity Game",
-    "summary": "Southwest Airlines is planning the largest airline lounge in the Americas, opening in 2029.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-18T21:00:18Z",
-    "url": "https://simpleflying.com/southwest-airlines-planning-beat-out-united-lounge-54000-square-foot-capacity-game/",
-    "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "2d23a0d55844",
-    "title": "UK Revises General Aviation Pilot Licensing Rules",
-    "summary": "The changes address pilot medical requirements, instructor privileges and electric aircraft operations.",
-    "source": "AvWeb",
-    "category": "training",
-    "publishedDate": "2026-12-18T20:32:23Z",
-    "url": "https://avweb.com/aviation-news/uk-revises-general-aviation-pilot-license/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "0f9e50fb00e8",
-    "title": "Southwest Airlines Rolls Out 737 MAX 7s On 6.5-Hour Nonstops [See Map]",
-    "summary": "The 150-seat MAX 7 is slated for Hawaii routes where Southwest can pair added range with capacity for thinner markets. Check them out here!",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-18T20:30:18Z",
-    "url": "https://simpleflying.com/southwest-airlines-rolls-out-737-max-7s-65-hour-nonstops/",
-    "airlineTag": "Southwest Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "7d632657ed2c",
-    "title": "Amazon, Zipline Partner for Autonomous Drone Delivery",
-    "summary": "Beginning in 2027, eligible orders from select Amazon Now and Same-Day sites can be dropped off via Zipline\u2019s electric UAVs.",
-    "source": "Flying Magazine",
-    "category": "industry",
-    "publishedDate": "2026-12-18T20:30:00Z",
-    "url": "https://www.flyingmag.com/amazon-zipline-partner-for-autonomous-drone-delivery/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "21187e268a93",
-    "title": "FAA approves 750-hp turboprop conversion for iconic de Havilland Beaver",
-    "summary": "Nearly 80 years after the de Havilland Canada DHC-2 Beaver first flew, the US Federal Aviation Administration (FAA)&#8230; The post FAA approves 750-hp turboprop conversion for iconic de Havilland Beaver appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-18T20:14:57Z",
-    "url": "https://www.aerotime.aero/articles/faa-approves-de-havilland-bx-turbo-beaver-conversion",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "4faf2a67c6c7",
-    "title": "American Airlines Plans Shannon Return With Daily Airbus A321XLR Flights For Ryder Cup 2027",
-    "summary": "American Airlines is returning to Shannon with daily Airbus A321XLR flights to capitalize on demand for the Ryder Cup.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-18T20:08:25Z",
-    "url": "https://simpleflying.com/american-airlines-plans-shannon-return-daily-airbus-a321xlr-flights-ryder-cup-2027/",
-    "airlineTag": "American Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "270b7e4257be",
-    "title": "Flying Christmas Day? American Runs 32% Fewer Flights, Cuts 53 Routes",
-    "summary": "One major hub will have 45% fewer flights on the festive day...",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-18T19:05:20Z",
-    "url": "https://simpleflying.com/flying-christmas-day-american-runs-32-fewer-flights-cuts-53-routes/",
-    "airlineTag": null,
     "isBreaking": false
   }
 ]
