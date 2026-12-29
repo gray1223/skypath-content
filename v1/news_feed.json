@@ -1,5 +1,60 @@
 [
   {
+    "id": "f6ca101e6694",
+    "title": "FAA Lifts Most Of Its Cuba Flight Ban, But Eastern Cuba Stays Off-Limits Until Wednesday",
+    "summary": "US airlines can fly through Havana's airspace again, but eastern Cuba stays closed and an American 737 has been stuck at Santa Clara for four days.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-29T22:26:38Z",
+    "url": "https://simpleflying.com/faa-lifts-cuba-flight-ban-eastern-cuba-off-limits/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "bf622011ec45",
+    "title": "8+ Hours On A Boeing 737 MAX? Inside Alaska Airlines' Bold New Nonstop Asia Route",
+    "summary": "Alaska's new Anchorage-Tokyo service will put the Boeing 737 MAX 8 on an extraordinary eight-hour Pacific crossing in 2027.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-29T21:05:21Z",
+    "url": "https://simpleflying.com/8-hours-on-a-boeing-737-max-alaska-airlines-bold-new-nonstop-asia-route/",
+    "airlineTag": "Alaska Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "f2c6d85c9007",
+    "title": "How The Airline That Invented Lie-Flat Seats Continues To Innovate In Luxury Travel",
+    "summary": "The lie-flat seats in most business classes once only existed on British Airways, the pioneer of this concept. Even today, the airline is innovating",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-29T21:00:20Z",
+    "url": "https://simpleflying.com/how-airline-invented-lie-flat-seats-continues-luxury-travel/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "6cb2ed1bce55",
+    "title": "Surf Air Mobility to Acquire Fintech Company Tuvoli",
+    "summary": "Integration will create transaction-based revenue stream within AI-powered SurfOS, operator says.",
+    "source": "Flying Magazine",
+    "category": "industry",
+    "publishedDate": "2026-12-29T21:00:00Z",
+    "url": "https://www.flyingmag.com/surf-air-mobility-to-acquire-fintech-tuvoli/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "2b336feedc9b",
+    "title": "Zipline Aircraft Registrations Surpass 4,100",
+    "summary": "The drone delivery company\u2019s new aircraft registrations nearly quadrupled in 2026 through late November compared with all of 2025.",
+    "source": "AvWeb",
+    "category": "industry",
+    "publishedDate": "2026-12-29T20:49:00Z",
+    "url": "https://avweb.com/aviation-news/zipline-aircraft-registration-surpass-4100/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "78a365c06d3c",
     "title": "Training and Safety Tip: Runway reduction considerations",
     "summary": "It has been said that one of the three most useless things in aviation is the runway behind you (the other two are the altitude above you and the fuel in the truck). While that may be true, sometimes departing from an intersection, rather than using the full runway length, is ...",
@@ -7,6 +62,61 @@
     "category": "training",
     "publishedDate": "2026-12-29T20:36:00Z",
     "url": "https://aopa.org/news-and-media/all-news/2026/december/29/training-and-safety-tip-runway-reduction-considerations?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "dec7bdbc43ee",
+    "title": "Embraer ERJ-145 Crash Leaves 4 Dead, First Officer As Sole Survivor",
+    "summary": "XEJet confirms the identities of the four victims as Nigerian investigators begin examining the deadly accident near Owerri.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-29T19:49:21Z",
+    "url": "https://simpleflying.com/embraer-erj-145-crash-4-dead-first-officer-survivor/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "196baa73270a",
+    "title": "FAA Proposes $65,000 Fine Against 21 Air",
+    "summary": "The agency alleges the cargo carrier excluded 11 employees from its mandatory random drug and alcohol testing program.",
+    "source": "AvWeb",
+    "category": "industry",
+    "publishedDate": "2026-12-29T19:40:00Z",
+    "url": "https://avweb.com/aviation-news/faa-proposes-fine-against-21-air/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "8bda540116b3",
+    "title": "United Airlines' Unusual 6-Hour Nonstop Route Finally Returns In 2 Weeks",
+    "summary": "It'll be the carrier's fourth-longest nonstop narrowbody service from this major hub in January...",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-29T19:05:21Z",
+    "url": "https://simpleflying.com/united-airlines-unusual-6-hour-nonstop-route-finally-returns-in-2-weeks/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "b9f168534327",
+    "title": "FAA Mandates Boeing 757 Wing Inspections",
+    "summary": "A new airworthiness directive follows 13 reports of cracking in wing panels installed during winglet modifications.",
+    "source": "AvWeb",
+    "category": "regulatory",
+    "publishedDate": "2026-12-29T17:29:00Z",
+    "url": "https://avweb.com/aviation-news/faa-boeing-757-wing-inspections/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "53a9fcbb3f57",
+    "title": "Bombardier Lowers Delivery, Revenue Guidance Over Challenger Disruptions",
+    "summary": "Dispute with labor union led to \u2018operational disruptions\u2019 that impacted fourth-quarter Challenger business jet deliveries.",
+    "source": "Flying Magazine",
+    "category": "military",
+    "publishedDate": "2026-12-29T17:00:00Z",
+    "url": "https://www.flyingmag.com/bombardier-lowers-delivery-guidance-challenger/",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -2086,116 +2196,6 @@
     "category": "industry",
     "publishedDate": "2026-12-20T22:31:17Z",
     "url": "https://simpleflying.com/how-many-hours-can-airbus-a350-1000-fly-without-refueling/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "cfab8d04624b",
-    "title": "Delta Air Lines Pilots\u2019 20.5-Hour Duty Day Left 70 Minutes Until Timeout After Forced Fuel Stop",
-    "summary": "An alternate airport closure forced Delta's A350 to refuel in Tokyo, leaving its pilots with little time before their duty limit.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T22:09:07Z",
-    "url": "https://simpleflying.com/delta-air-lines-pilots-20-5-hour-duty-day-70-minuted-timeout-forced-fuel-timeout/",
-    "airlineTag": "Delta Air Lines",
-    "isBreaking": false
-  },
-  {
-    "id": "32c8be8becb5",
-    "title": "Air Force One's MetLife Arrival Pass Got The Headlines, But The Return Pass Came 8 Minutes After Newark Takeoff",
-    "summary": "How Air Force One flyovers work, and how the US president travels.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T21:00:17Z",
-    "url": "https://simpleflying.com/air-force-one-metlife-arrival-pass-headlines-return-pass-came-8-minutes-after-newark-takeoff/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "d564ac29aad1",
-    "title": "Breeze Airways' 8 Busiest Routes In 2026",
-    "summary": "Most of Breeze's busiest routes are to Florida, but the busiest is an unlikely Utah and Orange County pairing.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T20:00:17Z",
-    "url": "https://simpleflying.com/breeze-airways-8-busiest-routes-2026/",
-    "airlineTag": "Breeze Airways",
-    "isBreaking": false
-  },
-  {
-    "id": "7ee05e5007a9",
-    "title": "United Restarts 16-Hour Nonstop Route: Here's The Catch For Flyers",
-    "summary": "The airline started the route last winter only but has struggled to attract the passengers.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T19:01:02Z",
-    "url": "https://simpleflying.com/united-airlines-restarts-16-hour-nonstop-route-catch-for-flyers/",
-    "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "f8af68bf4b89",
-    "title": "How Iran Defied Sanctions To Build A Secret Boeing Fleet",
-    "summary": "Smuggling jetliners to Tehran.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T18:30:17Z",
-    "url": "https://simpleflying.com/how-iran-defied-sanctions-build-secret-boeing-fleet/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "15593229303c",
-    "title": "How The Airbus A220 Combines Big Jet Comfort With Small Jet Efficiency",
-    "summary": "The A220 was built to sit between the regional and narrowbody airliner markets with a potential stretch taking it deeper into narrowbody territory.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T17:00:17Z",
-    "url": "https://simpleflying.com/how-airbus-a220-combines-big-jet-comfort-small-jet-efficiency/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "59be351d37b8",
-    "title": "American Airlines' Airbus A321XLR Expansion: 7 New Routes You Can Fly In 2027",
-    "summary": "Six are long-haul international services, but look out for the one-off East Coast domestic hop.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T17:00:17Z",
-    "url": "https://simpleflying.com/american-airlines-a321xlr-expansion-7-new-routes-you-can-fly-2027/",
-    "airlineTag": "American Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "20d8669387ef",
-    "title": "Why Horizon Air Keeps Taking Embraer E175s Despite Tariff Threats: Pilot Contracts Leave It No Other New Regional Jet",
-    "summary": "The regional subsidiary of Alaska Airlines has taken delivery of the Embraer E175.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T16:00:17Z",
-    "url": "https://simpleflying.com/horizon-air-keeps-taking-embraer-e175s-tariff-threats-pilot-contracts-leave-no-other-new-regional-jet/",
-    "airlineTag": "Alaska Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "9a6b0e61bd20",
-    "title": "The US Air Force Still Flies 76 B-52s More Than 70 Years After Its 1st Flight",
-    "summary": "The B-52 could fly until 2052, but can the US Air Force overcome modernization delays and costs to keep the 70-year-old bomber airborne?",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T15:00:17Z",
-    "url": "https://simpleflying.com/usaf-still-flies-76-b-52-more-than-70-years-1st-flight/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "7ae8695e026f",
-    "title": "10,500+ Miles: Europe\u2019s 10 Longest Nonstop Flights In 2027, Including 2 New Routes",
-    "summary": "These long-haul marathons link destinations both to the east and west of Europe.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T14:00:17Z",
-    "url": "https://simpleflying.com/10500-miles-europes-10-longest-nonstop-flights-in-2027/",
     "airlineTag": null,
     "isBreaking": false
   }
