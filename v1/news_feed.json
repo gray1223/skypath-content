@@ -1,5 +1,82 @@
 [
   {
+    "id": "78a365c06d3c",
+    "title": "Training and Safety Tip: Runway reduction considerations",
+    "summary": "It has been said that one of the three most useless things in aviation is the runway behind you (the other two are the altitude above you and the fuel in the truck). While that may be true, sometimes departing from an intersection, rather than using the full runway length, is ...",
+    "source": "AOPA",
+    "category": "training",
+    "publishedDate": "2026-12-29T20:36:00Z",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/29/training-and-safety-tip-runway-reduction-considerations?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "70e8d579ee29",
+    "title": "Why Do Pilots Use The Term Pan-Pan?",
+    "summary": "The emergency protocol explained.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-29T14:00:21Z",
+    "url": "https://simpleflying.com/why-do-pilots-use-term-pan-pan/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "f9b7e8176cc3",
+    "title": "FAA Bars U.S. Aircraft From Cuban Airspace",
+    "summary": "The prohibition affects general aviation and commercial operators at all altitudes through Tuesday morning.",
+    "source": "AvWeb",
+    "category": "industry",
+    "publishedDate": "2026-12-29T12:34:00Z",
+    "url": "https://avweb.com/aviation-news/faa-bars-us-aircraft-cuban-airspace/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "8d82377ea1e1",
+    "title": "American Airlines 737 Pilots Report Rare 'Extreme' Turbulence At 30,000 Feet Over DC",
+    "summary": "Flyers over the nation's capital experience the fury of a nor'easter as winter storms roll in.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-29T11:15:37Z",
+    "url": "https://simpleflying.com/american-airlines-737-pilots-extreme-turbulence-washington-dc/",
+    "airlineTag": "American Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "4ff360eae19a",
+    "title": "The Top 5 Highest Paid US Air Force Pilot Ranks & Their Average 2026 Salaries",
+    "summary": "Air Force pilots are paid based on their rank and years of service, although even the highest ranks typically earn less than commercial pilots.",
+    "source": "Simple Flying",
+    "category": "military",
+    "publishedDate": "2026-12-29T11:01:53Z",
+    "url": "https://simpleflying.com/the-highest-paid-usaf-pilot-ranks-average-salaries-in-2026/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "cc93beb929e6",
+    "title": "The VC-25A Air Force One Has A Medical Suite, 2 Galleys & Room For Over 70 Passengers",
+    "summary": "The long standing Air Force One is far more capable than any other 747 built for commercial service.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-29T09:00:20Z",
+    "url": "https://simpleflying.com/vc-25a-air-force-one-medical-suite-2-galleys-room-over-70-passengers/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "eb3dceb7a64b",
+    "title": "Here's Why Australia Canceled Its Order For F-35 Fighter Jets",
+    "summary": "Australia has extended the life of its Super Hornets, allowing it to cancel its final order of F-35s with the option to buy them another day.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-29T08:00:20Z",
+    "url": "https://simpleflying.com/why-australia-canceled-order-f-35-jets/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
     "id": "fe4e6943f271",
     "title": "The Most-Produced American Supersonic Military Aircraft Could Be Retired By The New Decade After 70 Years Of Flying",
     "summary": "With over 5,000 examples delivered, the F-4 is the most produced US supersonic fighter jet, but its day is coming to an end, while the F-16 continues.",
@@ -1381,7 +1458,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-23T00:01:38Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/22/what-the-rotor-act-means-for-ga?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/22/what-the-rotor-act-means-for-ga?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1414,7 +1491,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-22T23:01:00Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/22/training-and-safety-tip-use-caution-after-maintenance?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/22/training-and-safety-tip-use-caution-after-maintenance?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1733,7 +1810,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-22T01:48:45Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/21/florida-pilots-lead-effort-to-reopen-everglades-airport?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/21/florida-pilots-lead-effort-to-reopen-everglades-airport?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1755,7 +1832,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-21T22:01:59Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/21/pilots-criticize-50-landing-fee-proposal-in-austin?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/21/pilots-criticize-50-landing-fee-proposal-in-austin?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -2120,83 +2197,6 @@
     "publishedDate": "2026-12-20T14:00:17Z",
     "url": "https://simpleflying.com/10500-miles-europes-10-longest-nonstop-flights-in-2027/",
     "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "3a0e2ed22fc6",
-    "title": "Lawsuit: Alaska Airlines Fliers Suffer Life-Threatening Reaction To Nut-Free-Claimed Meal",
-    "summary": "Alaska Airlines is facing a lawsuit after two crew members allegedly told two highly allergic passengers that the pasta salad was nut-free. The incident occurred on Alaska Airlines flight 355, a nonstop international service from Keflavik International in Iceland to Seattle-Ta...",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T13:31:18Z",
-    "url": "https://simpleflying.com/video/lawsuit-alaska-airlines-fliers-suffer-life-threatening-reaction-to-nut-free-claimed-meal/",
-    "airlineTag": "Alaska Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "c5e538edbaef",
-    "title": "Boeing's 30 Stored 777X Jets Need Years Of Rework Before Airlines Get Them",
-    "summary": "30 Boeing 777X jets are built, stored, and not going anywhere for years.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T12:30:17Z",
-    "url": "https://simpleflying.com/boeing-30-stored-777x-jets-need-years-rework-before-airlines-get-them/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "684d5925c871",
-    "title": "The Pilot Mix-Up That Can Send Air Traffic Controllers Into Panic Over Flight Hijacking",
-    "summary": "A single transponder mistake can trigger fighter jet scrambles. Discover why squawk 7500 causes such a serious aviation security response.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T08:00:17Z",
-    "url": "https://simpleflying.com/pilot-mix-up-send-air-traffic-controllers-panic-flight-hijacking/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "6cc06a6d0f4d",
-    "title": "The FAA Findings That Made It Decide To Ban Airbus A220 Takeoffs In Frozen Fog",
-    "summary": "A220 aircraft may not have experienced direct incidents, but the potential for catastrophe is too large to ignore.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T05:00:17Z",
-    "url": "https://simpleflying.com/faa-findings-decide-ban-airbus-a220-takeoffs-frozen-fog/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "aa8da9adaa14",
-    "title": "New York-Bound Delta Airbus A330 Diverts To Dallas After Bleed Air Faults Hit Both Engines",
-    "summary": "Passengers continued to JFK on a replacement A330, arriving more than 11 hours after the scheduled time.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T03:29:55Z",
-    "url": "https://simpleflying.com/delta-airbus-airbus-a330-diverts-dallas-bleed-air-faults-engines/",
-    "airlineTag": "Delta Air Lines",
-    "isBreaking": false
-  },
-  {
-    "id": "b081eff19158",
-    "title": "Delta Passenger Flushes Wedding Ring Down A320 Toilet, Leaving Pilots Unsure Of Policy",
-    "summary": "The crew contacted ground operations after the ring entered the A320\u2019s vacuum-powered waste system, leaving its recovery uncertain.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-19T22:50:21Z",
-    "url": "https://simpleflying.com/delta-passenger-wedding-ring-a320-toilet-pilots-policy/",
-    "airlineTag": "Delta Air Lines",
-    "isBreaking": false
-  },
-  {
-    "id": "efbe08800381",
-    "title": "How Much Cheaper Frontier Airlines Really Is Than Delta Once You Add Bag & Seat Fees",
-    "summary": "Low-cost airlines can get close to mainline carriers if you pay for baggage.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-19T21:00:17Z",
-    "url": "https://simpleflying.com/how-much-cheaper-frontier-airlines-really-delta-add-bag-seat-fees/",
-    "airlineTag": "Delta Air Lines",
     "isBreaking": false
   }
 ]
