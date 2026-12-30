@@ -1,5 +1,60 @@
 [
   {
+    "id": "fbf93bd5e747",
+    "title": "FAA orders Boeing 757 wing inspections after multiple reports of cracks",
+    "summary": "The Federal Aviation Administration (FAA) has ordered inspections of certain Boeing 757-200 airliners after receiving 13 reports of&#8230; The post FAA orders Boeing 757 wing inspections after multiple reports of cracks appeared first on AeroTime.",
+    "source": "AeroTime",
+    "category": "industry",
+    "publishedDate": "2026-12-30T04:10:49Z",
+    "url": "https://www.aerotime.aero/articles/faa-boeing-757-wing-cracks-inspections-winglets",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "b66d67ee9449",
+    "title": "American Airlines Boeing 737 stranded in Cuba after US military strikes",
+    "summary": "An American Airlines Boeing 737-800 has been stranded at an airport in Cuba following US military strikes against&#8230; The post American Airlines Boeing 737 stranded in Cuba after US military strikes appeared first on AeroTime.",
+    "source": "AeroTime",
+    "category": "industry",
+    "publishedDate": "2026-12-30T04:03:05Z",
+    "url": "https://www.aerotime.aero/articles/american-airlines-boeing-737-stranded-cuba-us-strikes",
+    "airlineTag": "American Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "da1b9497ce52",
+    "title": "5 Reasons The United States Air Force Continues To Operate The F-15 Strike Eagle",
+    "summary": "Find out some characteristics that make the Strike Eagle a core combat aircraft.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-30T02:33:20Z",
+    "url": "https://simpleflying.com/5-reasons-usaf-operate-f-15-strike-eagle/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "a61e464d5c2f",
+    "title": "The A-10 Warthog's 30mm Cannon Fires 3,900 Rounds Per Minute",
+    "summary": "Why the Air Force built an entire plane around one massive autocannon.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-30T00:00:20Z",
+    "url": "https://simpleflying.com/a-10-warthot-30mm-cannon-fires-3900-rounds-minute/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "cbd201c30a87",
+    "title": "40 Boeing 757-200s Face Mandatory FAA Inspections Over Cracks That Could Cause Wing Separation",
+    "summary": "The new directive could affect United Airlines' entire Boeing 757-200 fleet as the carrier begins introducing its replacement.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-29T23:17:45Z",
+    "url": "https://simpleflying.com/40-boeing-757-200-mandatory-faa-inspections-cracks-wing-separation/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
     "id": "f6ca101e6694",
     "title": "FAA Lifts Most Of Its Cuba Flight Ban, But Eastern Cuba Stays Off-Limits Until Wednesday",
     "summary": "US airlines can fly through Havana's airspace again, but eastern Cuba stays closed and an American 737 has been stuck at Santa Clara for four days.",
@@ -61,7 +116,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-29T20:36:00Z",
-    "url": "https://aopa.org/news-and-media/all-news/2026/december/29/training-and-safety-tip-runway-reduction-considerations?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/29/training-and-safety-tip-runway-reduction-considerations?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1568,7 +1623,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-23T00:01:38Z",
-    "url": "https://aopa.org/news-and-media/all-news/2026/december/22/what-the-rotor-act-means-for-ga?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/22/what-the-rotor-act-means-for-ga?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1601,7 +1656,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-22T23:01:00Z",
-    "url": "https://aopa.org/news-and-media/all-news/2026/december/22/training-and-safety-tip-use-caution-after-maintenance?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/22/training-and-safety-tip-use-caution-after-maintenance?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1920,7 +1975,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-22T01:48:45Z",
-    "url": "https://aopa.org/news-and-media/all-news/2026/december/21/florida-pilots-lead-effort-to-reopen-everglades-airport?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/21/florida-pilots-lead-effort-to-reopen-everglades-airport?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -1942,7 +1997,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-21T22:01:59Z",
-    "url": "https://aopa.org/news-and-media/all-news/2026/december/21/pilots-criticize-50-landing-fee-proposal-in-austin?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/21/pilots-criticize-50-landing-fee-proposal-in-austin?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -2142,61 +2197,6 @@
     "publishedDate": "2026-12-21T07:46:10Z",
     "url": "https://simpleflying.com/delta-airbus-a321neo-diverts-overspeed-severe-turbulence-atlantic/",
     "airlineTag": "Delta Air Lines",
-    "isBreaking": false
-  },
-  {
-    "id": "3ebec12e7dba",
-    "title": "How Much Do Boeing 777 Pilots Make In 2026?",
-    "summary": "Boeing 777 pilots can easily earn six-figure salaries.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-21T02:45:17Z",
-    "url": "https://simpleflying.com/how-much-do-boeing-777-pilots-make-2026/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "fbb0218a5eb1",
-    "title": "Frontier Airlines' 6 Busiest Flight Routes Of 2026",
-    "summary": "During a year of high fuel prices, but buoyed by the collapse of Spirit, Frontier continues to expand its busiest routes across the United States.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-21T01:00:17Z",
-    "url": "https://simpleflying.com/frontier-airlines-6-busiest-flight-routes-2026/",
-    "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "e41046907614",
-    "title": "Delta Criticized For Downgrading Honeymooners On 9-Hour Flight While Still Selling Premium Seats",
-    "summary": "An aircraft substitution cut available Comfort seats by 32, leaving the four travelers in standard economy.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T23:41:34Z",
-    "url": "https://simpleflying.com/delta-air-lines-honeymoon-downgrade-9-hour-flight-selling-premium-seat/",
-    "airlineTag": "Delta Air Lines",
-    "isBreaking": false
-  },
-  {
-    "id": "c5049a378cf8",
-    "title": "Delta Air Lines Resumes Flights Between Atlanta & Tel Aviv After 3-Year Pause",
-    "summary": "Delta has restored its Atlanta-Tel Aviv route with three weekly A350 flights, reopening a key US-Israel connection after three years.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T23:23:13Z",
-    "url": "https://simpleflying.com/delta-airlines-resumes-flights-atlanta-tel-aviv-3-year-pause/",
-    "airlineTag": "Delta Air Lines",
-    "isBreaking": false
-  },
-  {
-    "id": "54b5a23b0b6c",
-    "title": "How Many Hours Can The Airbus A350-1000 Fly Without Refueling?",
-    "summary": "A titanic leap in aviation endurance, but at what cost to passengers and airlines?",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-20T22:31:17Z",
-    "url": "https://simpleflying.com/how-many-hours-can-airbus-a350-1000-fly-without-refueling/",
-    "airlineTag": null,
     "isBreaking": false
   }
 ]
