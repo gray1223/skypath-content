@@ -1,5 +1,38 @@
 [
   {
+    "id": "c8a1b3fadb8c",
+    "title": "Which Airlines Provide Amenity Kits In Economy Class?",
+    "summary": "Surprisingly, some airlines offer amenity kits in regular economy.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-31T02:30:21Z",
+    "url": "https://simpleflying.com/airlines-provide-amenity-kits-economy-class/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "51b32501b01f",
+    "title": "United Airlines Is Pioneering The Starlink Game Even Though It Wasn't The 1st US Carrier To Introduce It",
+    "summary": "United Airlines has turned high-speed inflight connectivity into a competitive weapon that could give it an advantage for years.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-31T01:00:20Z",
+    "url": "https://simpleflying.com/united-airlines-pioneering-starlink-game-even-though-1st-us-carrier-introduce/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "061a0a4e4ab9",
+    "title": "Over 250 Peak Daily Flights: Why Denver Is Southwest Airlines' Largest Airport",
+    "summary": "For how long will Denver stay Southwest Airlines' busiest airport?",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2026-12-31T00:00:20Z",
+    "url": "https://simpleflying.com/over-250-peak-daily-flights-why-denver-southwest-airlines-largest-airport/",
+    "airlineTag": "Southwest Airlines",
+    "isBreaking": false
+  },
+  {
     "id": "b538028b568a",
     "title": "US Navy Pilots In Training Will Now Make Their 1st Carrier Landing In An F/A-18 Or F-35",
     "summary": "No tailhook required to earn wings of gold?",
@@ -2164,39 +2197,6 @@
     "publishedDate": "2026-12-22T04:21:34Z",
     "url": "https://simpleflying.com/delta-air-lines-boeing-737-struck-de-icing-truck-reno-winglet/",
     "airlineTag": "Delta Air Lines",
-    "isBreaking": false
-  },
-  {
-    "id": "83d9497c89d2",
-    "title": "Airbus A320 Pilot Shares What It\u2019s Like Flying Through One Of The World's Most Challenging Terrains",
-    "summary": "An Airbus A320 pilot reveals what it\u2019s like flying through the Andes, sharing insight on terrain, training, and becoming a pilot in South America.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-22T02:30:19Z",
-    "url": "https://simpleflying.com/airbus-a320-pilot-flying-world-challenging-terrains/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "685af1e8a07c",
-    "title": "Florida pilots lead effort to reopen Everglades airport",
-    "summary": "The Miami-Dade Aviation Department reopened Dade-Collier Training and Transition Airport on December 18, after it closed unexpectedly in June 2025 when the State of Florida took over the site to build an immigration detention facility through an emergency order.",
-    "source": "AOPA",
-    "category": "training",
-    "publishedDate": "2026-12-22T01:48:45Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/21/florida-pilots-lead-effort-to-reopen-everglades-airport?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "290ed8cc7582",
-    "title": "India pledges to release Air India crash report despite court order",
-    "summary": "India\u2019s government has told Parliament that the final investigation report into the crash of Air India Flight 171&#8230; The post India pledges to release Air India crash report despite court order appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-21T22:10:09Z",
-    "url": "https://www.aerotime.aero/articles/india-air-india-flight-171-crash-report-public-release",
-    "airlineTag": null,
     "isBreaking": false
   }
 ]
