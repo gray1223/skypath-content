@@ -1,5 +1,38 @@
 [
   {
+    "id": "2142754d5f76",
+    "title": "The Rolls-Royce Engine Fix That Saves Airlines $450,000 Per Aircraft Every Year",
+    "summary": "Rolls-Royce engines have had their fair share of issues and controversy over recent years. Now, the manufacturer has regained the trust of customers.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2027-01-01T03:00:31Z",
+    "url": "https://simpleflying.com/rolls-royce-engine-fix-saves-airlines-year/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "d396386706b3",
+    "title": "Why The Same Emirates Airbus A380 Business Class Seat Can Cost $2,500 Or $10,000 Depending On When You Book",
+    "summary": "The answer largely comes down to the pricing strategy the airline uses.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2027-01-01T02:00:20Z",
+    "url": "https://simpleflying.com/why-same-emirates-airbus-a380-business-class-seat-cost-2500-10000-depending-book/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "c0e2212726d8",
+    "title": "Cross-Country American Airlines Flight Forced to Divert to Fresno Due To 49 MPH Gusts At SFO",
+    "summary": "A wind-shear warning sent the A321neo climbing from 1,000 feet as heavy rain and restricted visibility battered SFO.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2027-01-01T00:38:22Z",
+    "url": "https://simpleflying.com/cross-country-american-airlines-flight-forced-divert-fresno-49-mph-gusts-sfo/",
+    "airlineTag": "American Airlines",
+    "isBreaking": false
+  },
+  {
     "id": "50ddbf68b0cc",
     "title": "The 7 Oldest United States Air Force Bases & Their Strategic Roles",
     "summary": "Discover the rich history and vital roles of the USAF's oldest active bases.",
@@ -622,7 +655,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-29T20:36:00Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/29/training-and-safety-tip-runway-reduction-considerations?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/29/training-and-safety-tip-runway-reduction-considerations?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -2129,7 +2162,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-23T00:01:38Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/22/what-the-rotor-act-means-for-ga?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/22/what-the-rotor-act-means-for-ga?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   },
@@ -2162,40 +2195,7 @@
     "source": "AOPA",
     "category": "training",
     "publishedDate": "2026-12-22T23:01:00Z",
-    "url": "https://www.aopa.org/news-and-media/all-news/2026/december/22/training-and-safety-tip-use-caution-after-maintenance?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "7a880ac34916",
-    "title": "Viral Livestream Flights End in Brasher Warnings and Pilot Suspensions",
-    "summary": "Profanity on Utah tower frequency leaves two Blitz Aviation pilots suspended and highlights how to handle ATC deviations.",
-    "source": "Flying Magazine",
-    "category": "industry",
-    "publishedDate": "2026-12-22T22:00:00Z",
-    "url": "https://www.flyingmag.com/viral-livestream-flights-end-in-brasher-warnings-and-pilot-suspensions/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "bce34d124183",
-    "title": "Powerful storms threaten busiest US Christmas air travel period in 20 years",
-    "summary": "Powerful winter storms sweeping across the United States threaten to disrupt flights at some of the country\u2019s busiest&#8230; The post Powerful storms threaten busiest US Christmas air travel period in 20 years appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "military",
-    "publishedDate": "2026-12-22T21:59:45Z",
-    "url": "https://www.aerotime.aero/articles/us-christmas-air-travel-winter-storms-faa-2026",
-    "airlineTag": "United Airlines",
-    "isBreaking": false
-  },
-  {
-    "id": "f6bce61a9800",
-    "title": "Italy denies report Ukraine aid package includes 12 Eurofighter Typhoons",
-    "summary": "Italy has denied a report that 12 of its older Eurofighter Typhoons are destined for Ukraine under a military assistance package reportedly worth \u20ac2 billion. The post Italy denies report Ukraine aid package includes 12 Eurofighter Typhoons appeared first on AeroTime.",
-    "source": "AeroTime",
-    "category": "industry",
-    "publishedDate": "2026-12-22T21:42:26Z",
-    "url": "https://www.aerotime.aero/articles/italy-denies-eurofighter-typhoons-ukraine-military-aid",
+    "url": "https://aopa.org/news-and-media/all-news/2026/december/22/training-and-safety-tip-use-caution-after-maintenance?=utm_source=News&utm_medium=Content&utm_campaign=RSS",
     "airlineTag": null,
     "isBreaking": false
   }
