@@ -1,5 +1,60 @@
 [
   {
+    "id": "8bb03f969769",
+    "title": "Southwest Airlines Flyer Praises CEO After Cold Email, But Still Faults \u201cLack Of Empathy\"",
+    "summary": "Southwest has made amends with the passenger, but he still intends to raise concerns with senior management.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2027-01-02T02:40:03Z",
+    "url": "https://simpleflying.com/southwest-airlines-flyer-praises-ceo-cold-email-still-faults-lack-empathy/",
+    "airlineTag": "Southwest Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "3abb6c0a0883",
+    "title": "Where Did Delta Air Lines' Boeing 747s Come From?",
+    "summary": "Delta Air Lines retired the Boeing 747 for good in December 2017.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2027-01-02T02:00:20Z",
+    "url": "https://simpleflying.com/where-delta-air-lines-boeing-747s-came-from/",
+    "airlineTag": "Delta Air Lines",
+    "isBreaking": false
+  },
+  {
+    "id": "aa42a92e588f",
+    "title": "7 United Airlines Washington Dulles Routes With No Other DC-Area Nonstop, From Daily Toulouse To Seasonal Nice",
+    "summary": "The new services give Washington travelers more direct access to Europe, Africa, and the Caribbean while strengthening United\u2019s international hub.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2027-01-02T02:00:20Z",
+    "url": "https://simpleflying.com/7-united-airlines-washington-dulles-routes-no-other-dc-area-nonstop-daily-toulouse-seasonal-nice/",
+    "airlineTag": "United Airlines",
+    "isBreaking": false
+  },
+  {
+    "id": "09ca465e38ce",
+    "title": "In Its 38-Year History, This Airline's Flight Attendants Performed Magic Tricks Onboard: Now It Doesn't Exist",
+    "summary": "A remarkable airline indeed.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2027-01-02T00:00:20Z",
+    "url": "https://simpleflying.com/38-year-history-airline-flight-attendants-magic-tricks-onboard-now-doesnt-exist/",
+    "airlineTag": null,
+    "isBreaking": false
+  },
+  {
+    "id": "92bb1ddd0522",
+    "title": "24-Year-Old JetBlue Airbus A320 Emergency Lands Without Nose Gear In Fort Lauderdale",
+    "summary": "The aircraft reportedly suffered hydraulic issues, prompting a go-around.",
+    "source": "Simple Flying",
+    "category": "industry",
+    "publishedDate": "2027-01-01T22:35:17Z",
+    "url": "https://simpleflying.com/breaking-jetblue-airbus-a320-emergency-lands-without-nose-gear-in-fort-lauderdale/",
+    "airlineTag": "JetBlue Airways",
+    "isBreaking": false
+  },
+  {
     "id": "4da170bd7d31",
     "title": "Breaking: 24-Year-Old JetBlue Airbus A320 Emergency Lands Without Nose Gear In Fort Lauderdale",
     "summary": "The aircraft reportedly suffered hydraulic issues, prompting a go-around.",
@@ -2141,61 +2196,6 @@
     "category": "training",
     "publishedDate": "2026-12-23T18:41:54Z",
     "url": "https://avweb.com/flight-safety/faa-2027-random-drug-alcohol-testing-rates/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "136619018847",
-    "title": "The US Air Force Is Pouring 20 Acres Of Concrete At Guam's Andersen AFB But Refuses To Build Shelters",
-    "summary": "How America is investing in air power over the Pacific.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-23T18:41:25Z",
-    "url": "https://simpleflying.com/usaf-pouring-20-acres-concrete-guam-andersen-afb-refuses-shelters/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "ad68e1d060fa",
-    "title": "Boeing Lands $6.8 Billion EVA Air Order For 16 Additional 787-9 Dreamliners",
-    "summary": "With greater range than the 787-10, the aircraft are suited to EVA Air\u2019s nonstop links across North America.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-23T18:33:49Z",
-    "url": "https://simpleflying.com/boeing-lands-6-billion-eva-air-order-16-additional-787-9-dreamliners/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "5bfed077ea52",
-    "title": "All Gone: Allegiant Air Won't Fly To These 4 Destinations In 2027 [Full List]",
-    "summary": "All of these places on each side of the US stopped seeing the carrier in 2026...",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-23T18:05:18Z",
-    "url": "https://simpleflying.com/all-gone-allegiant-air-wont-fly-to-these-4-destinations-in-2027/",
-    "airlineTag": null,
-    "isBreaking": false
-  },
-  {
-    "id": "05633cadf3f9",
-    "title": "Delta Launches Rare 16-Hour Nonstop Route In January For A Surprising Reason [Map]",
-    "summary": "Delta's unusual Hong Kong flight will form part of a remarkable temporary expansion of Las Vegas's international network.",
-    "source": "Simple Flying",
-    "category": "industry",
-    "publishedDate": "2026-12-23T17:06:20Z",
-    "url": "https://simpleflying.com/delta-launches-rare-16-hour-nonstop-route-in-january/",
-    "airlineTag": "Delta Air Lines",
-    "isBreaking": false
-  },
-  {
-    "id": "1b4e27c2d0a4",
-    "title": "South Florida GA Airport Reopens",
-    "summary": "Air traffic resumes at Dade-Collier training and transition facility following its 18-month closure.",
-    "source": "Flying Magazine",
-    "category": "training",
-    "publishedDate": "2026-12-23T15:00:00Z",
-    "url": "https://www.flyingmag.com/florida-ga-airport-reopened-18-month-closure/",
     "airlineTag": null,
     "isBreaking": false
   }
